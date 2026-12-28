@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>產品系列總覽｜SGC 新晶成國際企業有限公司</title>
+  <meta name="description" content="完整瀏覽新晶成國際企業有限公司產品線：LED 電視牆、QSC / CERWIN-VEGA / ONKYO / Klipsch / ELAC / MIPRO / JTS / TEV 專業與家用音響、SGC 舞台電腦燈與特效、數位會議系統與 7.3 吋 E-Ink 電子桌牌。" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/sgc-logo-dark.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">首頁</a><span>/</span><span>產品系列</span>
+        </div>
+        <div class="eyebrow"><span class="eyebrow-dot"></span>PRODUCT CATALOG</div>
+        <h1>專業視聽與燈光產品系列</h1>
+        <p>
+          完整收錄新晶成五大核心產品線——從 LED 電視牆、舞台電腦燈與特效、PA 與家用劇院音響、智慧數位會議系統到專業訊號線材，支援分類篩選與關鍵字即時查詢。
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-pills" id="productCatBar" role="tablist" aria-label="產品主分類"></div>
+          <div class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input type="search" id="productSearch" placeholder="搜尋型號、品牌（如 P1.5、ONKYO、QSC、電子桌牌）" aria-label="搜尋產品" />
+          </div>
+        </div>
+
+        <div class="subfilter-bar" id="productSubBar"></div>
+
+        <div class="catalog-meta">
+          <span id="productCount">載入中...</span>
+          <a href="contact.html" class="card-link" style="margin:0;">找不到特定型號？洽詢專員 →</a>
+        </div>
+
+        <div class="grid-3" id="productGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Product Spec Modal -->
+  <div class="modal-backdrop" id="specModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="關閉視窗">×</button>
+      <div class="eyebrow" id="modalBrand" style="margin-bottom:12px;">BRAND</div>
+      <h2 id="modalTitle" style="font-size:1.45rem; font-weight:800; margin-bottom:10px; padding-right:36px;"></h2>
+      <p id="modalSummary" style="color:var(--text-muted); font-size:0.95rem;"></p>
+      <ul class="spec-list" id="modalSpecs"></ul>
+      <div style="display:flex; flex-wrap:wrap; gap:12px;">
+        <a id="modalInquiry" href="contact.html" class="btn btn-primary" style="flex:1;">詢問此型號報價與規劃</a>
+        <button type="button" class="btn btn-secondary" data-close-modal>關閉</button>
+      </div>
+    </div>
+  </div>
+
+  <footer id="site-footer"></footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

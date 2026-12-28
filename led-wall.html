@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LED 電視牆專區｜SGC 新晶成國際企業有限公司</title>
+  <meta name="description" content="新晶成全彩 LED 電視牆解決方案：室內小間距 P1.2/P1.5/P1.8、室內全彩 P2/P2.5/P3/P4、戶外全彩 P2.5–P10，附點間距選型與解析度試算工具。" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/sgc-logo-dark.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">首頁</a><span>/</span><span>LED 電視牆專區</span>
+        </div>
+        <div class="eyebrow"><span class="eyebrow-dot"></span>LED VIDEO WALL SOLUTIONS</div>
+        <h1>全彩 LED 電視牆整合工程</h1>
+        <p>
+          P 就是「點（Point）」的英文縮寫，後方的數字代表兩顆 LED 燈珠之間的距離。距離越小、像素密度越高，畫面也就越細膩清晰。新晶成提供從室內小間距 P1.2 至戶外高亮 P10 的完整規劃、鋼構安裝與實機校準服務。
+        </p>
+      </div>
+    </section>
+
+    <!-- Interactive Workbench -->
+    <section class="section">
+      <div class="container">
+        <div class="led-workbench reveal" id="ledWorkbench">
+          <div class="led-visual-card">
+            <img id="ledVisualImg" src="assets/images/hero-led-wall.jpg" alt="LED 電視牆系列展示" />
+            <div class="led-visual-overlay">
+              <div class="led-spec-hud">
+                <span class="hud-chip mono" id="ledHudCode">點間距 P1.2 (1.2 mm)</span>
+                <span class="hud-chip" id="ledHudDist">最佳觀距 1.2 – 3.5 公尺</span>
+              </div>
+              <div>
+                <span class="eyebrow" id="ledSeriesBadge" style="margin-bottom: 10px;">近距離超高解析旗艦</span>
+                <h2 id="ledSeriesTitle" style="font-size: 1.55rem; margin-bottom: 8px;">室內小間距 LED 電視牆</h2>
+                <p id="ledSeriesDesc" style="color: rgba(226,232,240,0.88); font-size: 0.94rem;"></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="led-selector-card">
+            <div>
+              <div class="pitch-tabs" role="tablist">
+                <button type="button" class="pitch-tab active" data-led-series="fine">室內小間距</button>
+                <button type="button" class="pitch-tab" data-led-series="indoor">室內全彩</button>
+                <button type="button" class="pitch-tab" data-led-series="outdoor">戶外全彩</button>
+              </div>
+              <div class="pitch-pills" id="ledPitchPills"></div>
+            </div>
+
+            <div class="pitch-detail-grid">
+              <div class="spec-box">
+                <div class="spec-box-label">點間距規格</div>
+                <div class="spec-box-value mono" id="specSpacing"></div>
+              </div>
+              <div class="spec-box">
+                <div class="spec-box-label">建議最佳觀賞距離</div>
+                <div class="spec-box-value" id="specDistance"></div>
+              </div>
+              <div class="spec-box">
+                <div class="spec-box-label">典型亮度輸出</div>
+                <div class="spec-box-value mono" id="specBrightness"></div>
+              </div>
+              <div class="spec-box">
+                <div class="spec-box-label">畫面表現 / 防護等級</div>
+                <div class="spec-box-value" id="specRefresh"></div>
+              </div>
+              <div class="spec-box" style="grid-column: 1 / -1;">
+                <div class="spec-box-label">適用場域說明</div>
+                <div class="spec-box-value" id="specUsage" style="font-weight: 600;"></div>
+              </div>
+            </div>
+
+            <div>
+              <div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:8px; font-weight:700;">推薦場域標籤</div>
+              <div class="venue-tags" id="ledVenues"></div>
+            </div>
+
+            <a id="ledInquiryBtn" href="contact.html" class="btn btn-primary">詢問此規格配置與報價 <span>→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pitch & Resolution Calculator -->
+    <section class="section section-alt" id="calculator">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span>INTERACTIVE SIZING TOOL</div>
+          <h2 class="section-title">LED 電視牆間距與解析度快速試算</h2>
+          <p class="section-desc">輸入您的場地環境、觀眾最近觀賞距離與預計螢幕尺寸，系統即時為您推薦最合適的 SGC LED 點間距型號。</p>
+        </div>
+
+        <div class="calc-card reveal">
+          <div class="calc-control">
+            <div class="field-group">
+              <label for="calcEnv">安裝環境類型</label>
+              <select id="calcEnv" class="field-select">
+                <option value="indoor">室內場域（會議室、禮堂、大廳、商場、宴會廳）</option>
+                <option value="outdoor">戶外場域（廣場、體育場館、車站、建築外牆）</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label for="calcDist">觀眾最近觀賞距離：<strong class="mono" id="calcDistVal" style="color:var(--accent);">3.0 公尺</strong></label>
+              <input id="calcDist" type="range" min="1.2" max="30" step="0.5" value="3" style="accent-color: var(--accent); cursor:pointer;" />
+            </div>
+
+            <div class="form-row">
+              <div class="field-group">
+                <label for="calcWidth">預計螢幕寬度（公尺）</label>
+                <input id="calcWidth" type="number" class="field-input mono" value="4.8" min="1" max="30" step="0.2" />
+              </div>
+              <div class="field-group">
+                <label for="calcHeight">預計螢幕高度（公尺）</label>
+                <input id="calcHeight" type="number" class="field-input mono" value="2.7" min="1" max="15" step="0.2" />
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-result">
+            <div style="font-size:0.84rem; font-weight:700; color:var(--text-muted); letter-spacing:0.08em;">推薦點間距型號</div>
+            <div class="calc-big-pitch" id="calcPitchOut">P1.5</div>
+            <div style="font-weight:800; font-size:1.05rem; margin-bottom:8px;" id="calcSeriesOut">室內小間距 LED 電視牆</div>
+            <div class="mono" style="font-size:0.9rem; color:var(--text-secondary); margin-bottom:14px;" id="calcResOut"></div>
+            <p style="font-size:0.92rem; color:var(--text-muted); margin-bottom:22px;" id="calcNoteOut"></p>
+            <a id="calcQuoteBtn" href="contact.html" class="btn btn-primary">帶入試算規格預約場勘 <span>→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Comparison Table -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span>SPECIFICATION MATRIX</div>
+          <h2 class="section-title">全彩 LED 電視牆常用型號總表</h2>
+          <p class="section-desc">完整對應新晶成三大主力產品線，並可搭配視訊整合播放器、舞台燈光與音響系統一次統包。</p>
+        </div>
+
+        <div class="table-wrap reveal" style="margin-bottom: 56px;">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>系列類別</th>
+                <th>常用型號</th>
+                <th>建議觀看距離</th>
+                <th>亮度範圍</th>
+                <th>典型適用場域</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>室內小間距 LED 電視牆</strong></td>
+                <td class="mono" style="color:var(--accent); font-weight:700;">P1.2 / P1.5 / P1.8</td>
+                <td>1.2 – 6 公尺</td>
+                <td class="mono">600 – 900 nits</td>
+                <td>指揮監控中心、企業會議室、銀行、證券中心、接待大廳、展館</td>
+              </tr>
+              <tr>
+                <td><strong>室內全彩 LED 電視牆</strong></td>
+                <td class="mono" style="color:var(--accent); font-weight:700;">P2 / P2.5 / P3 / P4</td>
+                <td>2 – 16 公尺</td>
+                <td class="mono">800 – 1,200 nits</td>
+                <td>學校禮堂、飯店宴會廳、婚慶電視牆、購物中心、多功能室、售票大廳</td>
+              </tr>
+              <tr>
+                <td><strong>戶外全彩 LED 電視牆</strong></td>
+                <td class="mono" style="color:var(--accent); font-weight:700;">P2.5 / P3 / P4 / P5 / P6 / P8 / P10</td>
+                <td>2.5 – 50+ 公尺</td>
+                <td class="mono">4,500 – 7,500 nits</td>
+                <td>大型娛樂廣場、體育場館、競賽場館、機場車站、戶外演出舞台與建築外牆</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="feature-card reveal">
+          <h3 style="margin-bottom: 14px;">完整 18 大適用場域總覽</h3>
+          <div class="venue-tags">
+            <span class="venue-tag">購物中心</span>
+            <span class="venue-tag">銀行</span>
+            <span class="venue-tag">企業事業單位</span>
+            <span class="venue-tag">體育場館</span>
+            <span class="venue-tag">競賽場館</span>
+            <span class="venue-tag">展場與展館</span>
+            <span class="venue-tag">售票大廳</span>
+            <span class="venue-tag">接待大廳</span>
+            <span class="venue-tag">多功能室</span>
+            <span class="venue-tag">酒店與宴會廳</span>
+            <span class="venue-tag">會議室</span>
+            <span class="venue-tag">大型商場</span>
+            <span class="venue-tag">學校與禮堂</span>
+            <span class="venue-tag">機場與車站</span>
+            <span class="venue-tag">證券中心</span>
+            <span class="venue-tag">指揮監控中心</span>
+            <span class="venue-tag">大型娛樂廣場</span>
+            <span class="venue-tag">婚慶與演出 LED 電視牆</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <h2>不確定該選哪一個點間距型號嗎？</h2>
+            <p>提供您的牆面寬高或現場照片，新晶成工程團隊將為您評估最佳解析度、結構安全與預算方案。</p>
+          </div>
+          <a href="contact.html?topic=LED%20電視牆規劃" class="btn btn-primary">立即預約專人評估 <span>→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

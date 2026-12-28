@@ -3,174 +3,461 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ENZO SYSTEM | enzo-system.com 上線測試頁</title>
-  <meta name="description" content="enzo-system.com 網站與網域部署測試頁。" />
-  <style>
-    :root {
-      --bg: #0b1120;
-      --surface: rgba(15, 23, 42, 0.78);
-      --border: rgba(148, 163, 184, 0.2);
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --ok: #22c55e;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      padding: 24px;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
-      color: var(--text);
-      background:
-        radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.16), transparent 45%),
-        radial-gradient(circle at 80% 80%, rgba(34, 197, 94, 0.12), transparent 45%),
-        var(--bg);
-      line-height: 1.6;
-    }
-
-    .card {
-      width: 100%;
-      max-width: 640px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 36px 32px;
-      backdrop-filter: blur(12px);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: #dcfce7;
-      background: rgba(34, 197, 94, 0.14);
-      border: 1px solid rgba(34, 197, 94, 0.35);
-      margin-bottom: 20px;
-    }
-
-    .dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--ok);
-      box-shadow: 0 0 10px var(--ok);
-    }
-
-    h1 {
-      font-size: clamp(1.75rem, 4vw, 2.35rem);
-      letter-spacing: -0.02em;
-      margin-bottom: 10px;
-    }
-
-    .domain {
-      color: var(--accent);
-    }
-
-    .subtitle {
-      color: var(--muted);
-      font-size: 1rem;
-      margin-bottom: 28px;
-    }
-
-    .info-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 12px;
-      margin-bottom: 24px;
-    }
-
-    .info-item {
-      padding: 14px 16px;
-      border-radius: 12px;
-      background: rgba(30, 41, 59, 0.65);
-      border: 1px solid rgba(148, 163, 184, 0.14);
-    }
-
-    .label {
-      display: block;
-      font-size: 0.78rem;
-      color: var(--muted);
-      margin-bottom: 4px;
-    }
-
-    .value {
-      font-size: 0.95rem;
-      font-weight: 600;
-      word-break: break-all;
-    }
-
-    .footer {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      padding-top: 18px;
-      border-top: 1px solid var(--border);
-      font-size: 0.84rem;
-      color: var(--muted);
-    }
-  </style>
+  <title>SGC 新晶成國際企業有限公司｜LED 電視牆・舞台燈光音響・智慧會議系統專家</title>
+  <meta name="description" content="新晶成國際企業有限公司（SGC）專精 LED 電視牆（室內小間距 P1.2–P1.8、室內全彩 P2–P4、戶外全彩 P2.5–P10）、舞台燈光音響規劃設計、專業 PA 系統與數位會議系統；完善細心施工與優質售後服務。" />
+  <meta name="keywords" content="新晶成國際企業有限公司,SGC,LED電視牆,室內小間距LED,舞台燈光音響規劃設計,擴大機,喇叭,CERWIN-VEGA,QSC,ONKYO,會議系統,電子桌牌,廣播系統" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/sgc-logo-dark.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
-  <main class="card">
-    <div class="badge">
-      <span class="dot" aria-hidden="true"></span>
-      <span>部署測試正常 · Online</span>
-    </div>
+  <header id="site-header"></header>
 
-    <h1>歡迎來到 <span class="domain">enzo-system.com</span></h1>
-    <p class="subtitle">
-      GitHub 與 Cloudflare 網域連線測試頁面已成功上線。正式網站建置中，敬請期待。
-    </p>
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg">
+        <img src="assets/images/hero-led-wall.jpg" alt="新晶成國際企業有限公司高解析室內無縫 LED 電視牆空間" />
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            SGC 新晶成國際企業有限公司 · 專業視聽工程整合
+          </div>
+          <h1>
+            以光影定義空間高度<br />
+            <span class="gradient-text">LED 電視牆與專業影音整合專家</span>
+          </h1>
+          <p class="hero-lead">
+            從室內超微間距 P1.2 LED 電視牆、大型戶外全彩顯示屏，到舞台電腦燈光、PA 專業音響與數位會議系統——新晶成以專業技術、完善細心的施工與優質售後服務，為您量身打造極致視聽空間。
+          </p>
+          <div class="hero-actions">
+            <a href="led-wall.html" class="btn btn-primary">探索 LED 電視牆規格 <span>→</span></a>
+            <a href="contact.html" class="btn btn-glass">預約免費場勘規劃</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-val">P1.2<span>–P10</span></div>
+              <div class="metric-label">室內小間距至戶外全彩</div>
+            </div>
+            <div>
+              <div class="metric-val">13<span>+</span></div>
+              <div class="metric-label">公開圖書館・校園・商場實績</div>
+            </div>
+            <div>
+              <div class="metric-val">90<span>+</span></div>
+              <div class="metric-label">國際品牌專業影音設備</div>
+            </div>
+            <div>
+              <div class="metric-val">360<span>°</span></div>
+              <div class="metric-label">場勘規劃・施工・售後保固</div>
+            </div>
+          </div>
+        </div>
 
-    <section class="info-grid" aria-label="連線狀態資訊">
-      <div class="info-item">
-        <span class="label">目前網域 (Host)</span>
-        <span class="value" id="host">載入中...</span>
-      </div>
-      <div class="info-item">
-        <span class="label">連線協定 (Protocol)</span>
-        <span class="value" id="protocol">載入中...</span>
-      </div>
-      <div class="info-item">
-        <span class="label">完整網址 (URL)</span>
-        <span class="value" id="url">載入中...</span>
-      </div>
-      <div class="info-item">
-        <span class="label">頁面載入時間</span>
-        <span class="value" id="loaded-at">載入中...</span>
+        <aside class="hero-panel" aria-label="LED 電視牆全系列一覽">
+          <div class="hero-panel-header">
+            <span class="hero-panel-title">全彩 LED 電視牆主力規格</span>
+            <span class="live-pill">一站式統包</span>
+          </div>
+          <div class="pitch-mini-list">
+            <div class="pitch-mini-item">
+              <div>
+                <strong>室內小間距 P1.2 / P1.5 / P1.8</strong>
+                <div><span>指揮監控中心・董事會議室・精品展廳</span></div>
+              </div>
+              <a href="led-wall.html" class="card-link" style="margin:0;">詳情 →</a>
+            </div>
+            <div class="pitch-mini-item">
+              <div>
+                <strong>室內全彩 P2 / P2.5 / P3 / P4</strong>
+                <div><span>學校禮堂・飯店宴會廳・購物中心・婚慶</span></div>
+              </div>
+              <a href="led-wall.html" class="card-link" style="margin:0;">詳情 →</a>
+            </div>
+            <div class="pitch-mini-item">
+              <div>
+                <strong>戶外高亮 P2.5 – P10</strong>
+                <div><span>體育場館・大型廣場・機場車站・建築外牆</span></div>
+              </div>
+              <a href="led-wall.html" class="card-link" style="margin:0;">詳情 →</a>
+            </div>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <footer class="footer">
-      <span>ENZO SYSTEM · 恩左科技</span>
-      <span>Build: Initial Test Page</span>
-    </footer>
+    <!-- Interactive LED Pitch Explorer -->
+    <section class="section" id="led-showcase">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span>LED VIDEO WALL ARCHITECTURE</div>
+          <h2 class="section-title">全彩 LED 電視牆｜點間距規格選型指南</h2>
+          <p class="section-desc">
+            「P」為「點（Point）」的英文縮寫，後方數字代表相鄰兩顆燈珠的中心距離（毫米）。距離越小，單位面積像素密度越高，近距離觀賞畫面越加細膩清晰。
+          </p>
+        </div>
+
+        <div class="led-workbench reveal" id="ledWorkbench">
+          <div class="led-visual-card">
+            <img id="ledVisualImg" src="assets/images/hero-led-wall.jpg" alt="LED 電視牆視覺示意" />
+            <div class="led-visual-overlay">
+              <div class="led-spec-hud">
+                <span class="hud-chip mono" id="ledHudCode">點間距 P1.2 (1.2 mm)</span>
+                <span class="hud-chip" id="ledHudDist">最佳觀距 1.2 – 3.5 公尺</span>
+              </div>
+              <div>
+                <span class="eyebrow" id="ledSeriesBadge" style="margin-bottom: 10px;">近距離超高解析旗艦</span>
+                <h3 id="ledSeriesTitle" style="font-size: 1.55rem; margin-bottom: 8px;">室內小間距 LED 電視牆</h3>
+                <p id="ledSeriesDesc" style="color: rgba(226,232,240,0.88); font-size: 0.94rem;">
+                  專為高端指揮監控中心、企業旗艦會議室與精密展館打造。
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="led-selector-card">
+            <div>
+              <div class="pitch-tabs" role="tablist" aria-label="LED 電視牆系列">
+                <button type="button" class="pitch-tab active" data-led-series="fine">室內小間距</button>
+                <button type="button" class="pitch-tab" data-led-series="indoor">室內全彩</button>
+                <button type="button" class="pitch-tab" data-led-series="outdoor">戶外全彩</button>
+              </div>
+              <div class="pitch-pills" id="ledPitchPills" aria-label="選擇點間距型號"></div>
+            </div>
+
+            <div class="pitch-detail-grid">
+              <div class="spec-box">
+                <div class="spec-box-label">點間距規格</div>
+                <div class="spec-box-value mono" id="specSpacing">P1.2（燈珠間距 1.2 mm）</div>
+              </div>
+              <div class="spec-box">
+                <div class="spec-box-label">建議最佳觀賞距離</div>
+                <div class="spec-box-value" id="specDistance">1.2 – 3.5 公尺</div>
+              </div>
+              <div class="spec-box">
+                <div class="spec-box-label">典型亮度輸出</div>
+                <div class="spec-box-value mono" id="specBrightness">600 – 800 nits</div>
+              </div>
+              <div class="spec-box">
+                <div class="spec-box-label">畫面表現 / 防護特性</div>
+                <div class="spec-box-value" id="specRefresh">≥ 3840 Hz 攝影無水波紋</div>
+              </div>
+              <div class="spec-box" style="grid-column: 1 / -1;">
+                <div class="spec-box-label">推薦應用場景</div>
+                <div class="spec-box-value" id="specUsage" style="font-weight: 600;">指揮監控中心、企業董事會議室、電視台攝影棚</div>
+              </div>
+            </div>
+
+            <div>
+              <div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:8px; font-weight:700;">常見導入場域</div>
+              <div class="venue-tags" id="ledVenues"></div>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:12px;">
+              <a id="ledInquiryBtn" href="contact.html" class="btn btn-primary" style="flex:1;">詢問此規格報價</a>
+              <a href="led-wall.html#calculator" class="btn btn-secondary">尺寸與間距試算器</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Solutions -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header center reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span>INTEGRATED AV SOLUTIONS</div>
+          <h2 class="section-title">四大專業視聽整合系統</h2>
+          <p class="section-desc">
+            結合顯示、擴聲、燈光與會議控制四大專業領域，提供單一窗口整合規劃，徹底消除跨系統相容與施工銜接風險。
+          </p>
+        </div>
+
+        <div class="grid-2 reveal">
+          <article class="solution-card">
+            <div class="solution-media">
+              <img src="assets/images/showcase-led-lobby.jpg" alt="LED 電視牆整合工程" loading="lazy" />
+              <span class="solution-badge">01 · LED DISPLAY</span>
+            </div>
+            <div class="solution-body">
+              <h3>LED 電視牆與視訊整合工程</h3>
+              <p>涵蓋室內小間距 P1.2–P1.8、室內全彩 P2–P4 及戶外全彩 P2.5–P10，適用於商場、銀行、禮堂、展館、飯店宴會廳、指揮中心與大型舞台。</p>
+              <div class="card-tags">
+                <span class="card-tag">無縫拼接</span>
+                <span class="card-tag">視訊處理器</span>
+                <span class="card-tag">客製鋼構施工</span>
+              </div>
+              <a href="led-wall.html" class="card-link">探索 LED 電視牆專區 <span>→</span></a>
+            </div>
+          </article>
+
+          <article class="solution-card">
+            <div class="solution-media">
+              <img src="assets/images/showcase-stage-av.jpg" alt="專業 PA 音響與舞台燈光特效" loading="lazy" />
+              <span class="solution-badge">02 · STAGE LIGHTING &amp; PA</span>
+            </div>
+            <div class="solution-body">
+              <h3>舞台電腦燈光・特效與 PA 音響系統</h3>
+              <p>代理與整合 CERWIN-VEGA、QSC TouchMix、MIPRO、JTS、TEV 專業音響及 SGC 電腦搖頭光束燈、成像燈、追蹤燈、全彩雷射與舞台特效。</p>
+              <div class="card-tags">
+                <span class="card-tag">QSC 數位混音</span>
+                <span class="card-tag">CERWIN-VEGA PA</span>
+                <span class="card-tag">SGC DMX 燈控</span>
+              </div>
+              <a href="products.html?cat=lighting" class="card-link">瀏覽舞台燈光與音響 <span>→</span></a>
+            </div>
+          </article>
+
+          <article class="solution-card">
+            <div class="solution-media">
+              <img src="assets/images/showcase-conference.jpg" alt="智慧數位會議系統與電子桌牌" loading="lazy" />
+              <span class="solution-badge">03 · SMART CONFERENCE</span>
+            </div>
+            <div class="solution-body">
+              <h3>SGC 智慧數位會議系統與 E-Ink 電子桌牌</h3>
+              <p>提供 DTS8100 數位會議主機、DSC-7200 主席／列席發言系統與 7.3 吋六色電子紙雙面桌牌，支援藍牙／NFC 秒速更新，打造高效率無紙化會議廳。</p>
+              <div class="card-tags">
+                <span class="card-tag">DTS8100 數位會議</span>
+                <span class="card-tag">7.3 吋電子桌牌</span>
+                <span class="card-tag">校園與企業會議廳</span>
+              </div>
+              <a href="products.html?cat=conference" class="card-link">探索會議系統產品 <span>→</span></a>
+            </div>
+          </article>
+
+          <article class="solution-card">
+            <div class="solution-media">
+              <img src="assets/images/showcase-hifi.jpg" alt="高階家用劇院與 Hi-Fi 視聽空間" loading="lazy" />
+              <span class="solution-badge">04 · HOME CINEMA &amp; HI-FI</span>
+            </div>
+            <div class="solution-body">
+              <h3>高階劇院擴大機・家用音響與廣播系統</h3>
+              <p>精選 ONKYO 8K Dolby Atmos / THX 認證環繞擴大機、CERWIN-VEGA XLS / SL / LA 劇院喇叭、Klipsch 與 ELAC 重低音，量身規劃私家視聽與商空廣播。</p>
+              <div class="card-tags">
+                <span class="card-tag">ONKYO 旗艦環擴</span>
+                <span class="card-tag">Klipsch / ELAC</span>
+                <span class="card-tag">商用廣播與線材</span>
+              </div>
+              <a href="products.html?cat=audio" class="card-link">瀏覽完整音響系列 <span>→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOT Featured Equipment (Upgraded from legacy HOT section) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span>HOT FEATURED SYSTEMS</div>
+          <h2 class="section-title">熱門主力設備與系統推薦</h2>
+          <p class="section-desc">精選客戶指定率最高的 LED 電視牆、PA 音響喇叭、電腦搖頭燈、旗艦擴大機與無紙化電子桌牌。</p>
+        </div>
+
+        <div class="grid-3 reveal">
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="18" x2="12" y2="21"/></svg>
+            </div>
+            <h3>LED 電視牆客製整合</h3>
+            <p style="margin-bottom: 14px;">室內小間距 P1.2–P1.8、室內全彩 P2–P4 與戶外全彩 P2.5–P10 全系列規劃施工，含現場實機老化測試。</p>
+            <a href="led-wall.html" class="card-link">查看規格與試算 <span>→</span></a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="14" r="4"/><line x1="12" y1="6" x2="12.01" y2="6"/></svg>
+            </div>
+            <h3>PA 音響喇叭與行動擴音</h3>
+            <p style="margin-bottom: 14px;">CERWIN-VEGA CVP/CVXL 專業喇叭、JTS WA-1 行動音柱與 TEV TA-380 無線擴音機，兼顧爆發力與清晰度。</p>
+            <a href="products.html?cat=audio" class="card-link">查看 PA 喇叭系列 <span>→</span></a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <h3>SGC 電腦燈與舞台燈光</h3>
+            <p style="margin-bottom: 14px;">X1/X5 搖頭光束燈、S-LED300 染色燈、150W COB 成像燈、400W 追蹤燈與全彩動畫雷射，精準 DMX512 聯動。</p>
+            <a href="products.html?cat=lighting" class="card-link">查看燈光設備 <span>→</span></a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h4l3-9 5 18 3-9h5"/></svg>
+            </div>
+            <h3>擴大機與數位混音機</h3>
+            <p style="margin-bottom: 14px;">ONKYO TX-RZ70 / TX-NR7100 認證環繞擴大機與 QSC TouchMix 數位混音機，滿足劇院與演藝廳嚴苛標準。</p>
+            <a href="products.html?cat=audio" class="card-link">查看擴大機與混音機 <span>→</span></a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+            </div>
+            <h3>SGC 數位會議與電子桌牌</h3>
+            <p style="margin-bottom: 14px;">DTS8100 數位會議主機與 7.3 吋六色 E-Ink 電子桌牌（BLE 5.0 / NFC 更新、續航 8 個月），升級現代會議室。</p>
+            <a href="products.html?cat=conference" class="card-link">查看會議系統 <span>→</span></a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3>完善施工與售後保固</h3>
+            <p style="margin-bottom: 14px;">深耕台中服務全台，從配線拉管、鋼構安裝、聲場與色彩校準到後續維護保養，讓系統長期穩定運行。</p>
+            <a href="about.html" class="card-link">認識新晶成團隊 <span>→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Real Cases -->
+    <section class="section section-alt">
+      <div class="container">
+        <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:20px; margin-bottom:42px;" class="reveal">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot"></span>PROJECT SHOWCASE</div>
+            <h2 class="section-title" style="margin-bottom:6px;">精選工程實績案例</h2>
+            <p class="section-desc">橫跨公共圖書館、大專院校、觀光園區、企業工廠與建案接待中心的真實交付經驗。</p>
+          </div>
+          <a href="cases.html" class="btn btn-secondary">瀏覽全部 13 項實績 <span>→</span></a>
+        </div>
+
+        <div class="grid-3 reveal">
+          <article class="case-card">
+            <div class="case-media">
+              <img src="assets/images/hero-led-wall.jpg" alt="二林圖書館 LED 電視牆建置工程" loading="lazy" />
+              <span class="solution-badge">LED 電視牆 ＋ 燈光音響</span>
+              <div class="case-media-meta">
+                <span style="font-size:0.82rem; font-weight:700;">彰化縣二林鎮</span>
+                <span class="mono" style="font-size:0.8rem;">2024</span>
+              </div>
+            </div>
+            <div class="case-body">
+              <h3>二林圖書館｜LED 電視牆與演藝音響工程</h3>
+              <p>同步建置室內高解析全彩 LED 電視牆與館內演藝空間燈光音響系統，提供藝文講座與公共展演清晰震撼的視聽體驗。</p>
+              <a href="cases.html" class="card-link">查看工程實績 <span>→</span></a>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-media">
+              <img src="assets/images/showcase-led-lobby.jpg" alt="竹圍預售屋與三好大型室內 LED 電視牆" loading="lazy" />
+              <span class="solution-badge">LED 電視牆</span>
+              <div class="case-media-meta">
+                <span style="font-size:0.82rem; font-weight:700;">新北竹圍 / 台灣中部</span>
+                <span class="mono" style="font-size:0.8rem;">2020–2022</span>
+              </div>
+            </div>
+            <div class="case-body">
+              <h3>竹圍預售屋 &amp; 三好場域｜商業視覺 LED 主牆</h3>
+              <p>無縫融入高級接待空間與宴會場域裝潢，高對比廣視角生動呈現建築 3D 動畫與品牌影音，全面提升空間格調。</p>
+              <a href="cases.html" class="card-link">查看工程實績 <span>→</span></a>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-media">
+              <img src="assets/images/showcase-conference.jpg" alt="彰化女中與僑光科大會議視聽系統" loading="lazy" />
+              <span class="solution-badge">會議系統 &amp; 視聽工程</span>
+              <div class="case-media-meta">
+                <span style="font-size:0.82rem; font-weight:700;">彰化市 / 台中市</span>
+                <span class="mono" style="font-size:0.8rem;">2021–2023</span>
+              </div>
+            </div>
+            <div class="case-body">
+              <h3>彰化女中 &amp; 僑光科大 B2｜智慧會議與擴聲系統</h3>
+              <p>針對校務會議廳與大型階梯會議室量身配置主席列席會議系統與均勻聲場擴聲，清晰收音零回授。</p>
+              <a href="cases.html" class="card-link">查看工程實績 <span>→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-Step Process & Partner Brands -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header center reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span>TURNKEY ENGINEERING PROCESS</div>
+          <h2 class="section-title">從現場勘查到長期保固的五步品質承諾</h2>
+          <p class="section-desc">完善細心的施工與優質售後服務，是新晶成每一個工程案最堅持的標準。</p>
+        </div>
+
+        <div class="process-grid reveal" style="margin-bottom: 64px;">
+          <div class="process-step">
+            <span class="step-num">STEP 01</span>
+            <h3>現場場勘評估</h3>
+            <p>量測空間尺度、觀看距離、採光與建築聲學條件，掌握現場電力與結構需求。</p>
+          </div>
+          <div class="process-step">
+            <span class="step-num">STEP 02</span>
+            <h3>客製規格規劃</h3>
+            <p>精準選定 LED 點間距、音響涵蓋角度與燈光會議配置，提供透明規格與預算方案。</p>
+          </div>
+          <div class="process-step">
+            <span class="step-num">STEP 03</span>
+            <h3>完善細心施工</h3>
+            <p>專業鋼構吊掛、隱蔽工程配線與機櫃標準整線，兼顧空間美感與長久安全。</p>
+          </div>
+          <div class="process-step">
+            <span class="step-num">STEP 04</span>
+            <h3>實機測試校準</h3>
+            <p>執行 LED 色彩均勻校正、聲場等化防回授與 DMX 燈光場景實測驗收。</p>
+          </div>
+          <div class="process-step">
+            <span class="step-num">STEP 05</span>
+            <h3>教育訓練與售後</h3>
+            <p>提供完整操作教學、技術支援與即時維修保養服務，讓設備隨時保持巔峰狀態。</p>
+          </div>
+        </div>
+
+        <div class="reveal" style="text-align:center;">
+          <div style="font-size:0.84rem; font-weight:700; color:var(--text-muted); letter-spacing:0.12em; margin-bottom:18px;">
+            嚴選合作與系統整合品牌
+          </div>
+          <div class="brand-strip">
+            <span class="brand-pill">SGC 專業系統</span>
+            <span class="brand-pill">CERWIN-VEGA</span>
+            <span class="brand-pill">QSC AUDIO</span>
+            <span class="brand-pill">ONKYO</span>
+            <span class="brand-pill">Klipsch</span>
+            <span class="brand-pill">ELAC</span>
+            <span class="brand-pill">MIPRO</span>
+            <span class="brand-pill">JTS</span>
+            <span class="brand-pill">TEV</span>
+            <span class="brand-pill">HH AUDIO</span>
+            <span class="brand-pill">CMP CABLE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="section" style="padding-top: 12px;">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <h2>準備升級您的 LED 電視牆或視聽空間嗎？</h2>
+            <p>無論是企業會議室、學校禮堂、飯店宴會廳、商業展館或戶外廣場，歡迎聯繫新晶成謝先生，免費為您安排專業評估與報價規劃。</p>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a href="contact.html" class="btn btn-primary">立即線上預約諮詢</a>
+            <a href="tel:0424379578" class="btn btn-glass">致電 04-2437-9578</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <script>
-    (function () {
-      document.getElementById("host").textContent = window.location.host || "local file";
-      document.getElementById("protocol").textContent = window.location.protocol.replace(":", "").toUpperCase();
-      document.getElementById("url").textContent = window.location.href;
-      document.getElementById("loaded-at").textContent = new Date().toLocaleString("zh-TW", {
-        hour12: false
-      });
-    })();
-  </script>
+  <footer id="site-footer"></footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
 </body>
 </html>
