@@ -1,6 +1,6 @@
 /* ==========================================================================
-   SGC 新晶成國際企業有限公司 — Structured Data Catalog
-   Faithfully migrated & refined from sgc-system.com.tw
+   SGC 新晶成國際企業有限公司 — Complete Standalone Product & Case Catalog
+   104 individual products faithfully migrated & refined from sgc-system.com.tw
    ========================================================================== */
 
 window.SGC_DATA = {
@@ -34,6 +34,15 @@ window.SGC_DATA = {
     "CMP CABLE"
   ],
 
+  categoryImages: {
+    led: "assets/images/hero-led-wall.jpg",
+    audio: "assets/images/showcase-hifi.jpg",
+    lighting: "assets/images/showcase-stage-av.jpg",
+    projector: "assets/images/showcase-led-lobby.jpg",
+    conference: "assets/images/showcase-conference.jpg",
+    cable: "assets/images/showcase-stage-av.jpg"
+  },
+
   ledSeries: {
     fine: {
       id: "fine",
@@ -44,30 +53,9 @@ window.SGC_DATA = {
         "專為高端指揮監控中心、企業旗艦會議室、接待大廳與精密展館打造。超微間距帶來無縫拼接與極致像素密度，近距離觀看依然細膩如畫。",
       image: "assets/images/hero-led-wall.jpg",
       pitches: [
-        {
-          code: "P1.2",
-          spacing: "1.2 mm",
-          distance: "1.2 – 3.5 公尺",
-          brightness: "600 – 800 nits",
-          refresh: "≥ 3840 Hz 攝影無水波紋",
-          usage: "指揮監控中心、企業董事會議室、電視台攝影棚、旗艦精品展廳"
-        },
-        {
-          code: "P1.5",
-          spacing: "1.5 mm",
-          distance: "1.5 – 5 公尺",
-          brightness: "600 – 800 nits",
-          refresh: "≥ 3840 Hz 高灰階顯示",
-          usage: "企業總部接待大廳、大型會議簡報廳、銀行與證券中心"
-        },
-        {
-          code: "P1.8",
-          spacing: "1.8 mm",
-          distance: "1.8 – 6 公尺",
-          brightness: "600 – 900 nits",
-          refresh: "≥ 3840 Hz 高對比廣視角",
-          usage: "多功能視聽室、預售屋接待中心、圖書館與文化展館"
-        }
+        { code: "P1.2", spacing: "1.2 mm", distance: "1.2 – 3.5 公尺", brightness: "600 – 800 nits", refresh: "≥ 3840 Hz 攝影無水波紋", usage: "指揮監控中心、企業董事會議室、電視台攝影棚、旗艦精品展廳" },
+        { code: "P1.5", spacing: "1.5 mm", distance: "1.5 – 5 公尺", brightness: "600 – 800 nits", refresh: "≥ 3840 Hz 高灰階顯示", usage: "企業總部接待大廳、大型會議簡報廳、銀行與證券中心" },
+        { code: "P1.8", spacing: "1.8 mm", distance: "1.8 – 6 公尺", brightness: "600 – 900 nits", refresh: "≥ 3840 Hz 高對比廣視角", usage: "多功能視聽室、預售屋接待中心、圖書館與文化展館" }
       ],
       venues: ["指揮監控中心", "企業會議室", "銀行與證券中心", "接待大廳", "展場展館", "預售屋展示中心"]
     },
@@ -80,38 +68,10 @@ window.SGC_DATA = {
         "兼具高性價比與出色色彩飽和度，廣泛應用於學校禮堂、飯店宴會廳、婚慶舞台、購物中心與多功能演藝廳，打造震撼視覺主牆。",
       image: "assets/images/showcase-led-lobby.jpg",
       pitches: [
-        {
-          code: "P2",
-          spacing: "2.0 mm",
-          distance: "2 – 8 公尺",
-          brightness: "800 – 1,000 nits",
-          refresh: "≥ 3840 Hz 穩定顯示",
-          usage: "大型會議廳、飯店宴會廳、精品商場形象主牆、多功能教室"
-        },
-        {
-          code: "P2.5",
-          spacing: "2.5 mm",
-          distance: "2.5 – 10 公尺",
-          brightness: "800 – 1,000 nits",
-          refresh: "≥ 3840 Hz 廣視角色彩一致",
-          usage: "學校禮堂、演講廳、婚慶 LED 電視牆、企業教育訓練中心"
-        },
-        {
-          code: "P3",
-          spacing: "3.0 mm",
-          distance: "3 – 12 公尺",
-          brightness: "900 – 1,200 nits",
-          refresh: "≥ 1920 / 3840 Hz",
-          usage: "大型宴會廳、購物中心中庭、舞台背景電視牆、售票大廳"
-        },
-        {
-          code: "P4",
-          spacing: "4.0 mm",
-          distance: "4 – 16 公尺",
-          brightness: "1,000 – 1,200 nits",
-          refresh: "≥ 1920 Hz 高耐用架構",
-          usage: "大型體育館、演出舞台、商場大型視覺看板"
-        }
+        { code: "P2", spacing: "2.0 mm", distance: "2 – 8 公尺", brightness: "800 – 1,000 nits", refresh: "≥ 3840 Hz 穩定顯示", usage: "大型會議廳、飯店宴會廳、精品商場形象主牆、多功能教室" },
+        { code: "P2.5", spacing: "2.5 mm", distance: "2.5 – 10 公尺", brightness: "800 – 1,000 nits", refresh: "≥ 3840 Hz 廣視角色彩一致", usage: "學校禮堂、演講廳、婚慶 LED 電視牆、企業教育訓練中心" },
+        { code: "P3", spacing: "3.0 mm", distance: "3 – 12 公尺", brightness: "900 – 1,200 nits", refresh: "≥ 1920 / 3840 Hz", usage: "大型宴會廳、購物中心中庭、舞台背景電視牆、售票大廳" },
+        { code: "P4", spacing: "4.0 mm", distance: "4 – 16 公尺", brightness: "1,000 – 1,200 nits", refresh: "≥ 1920 Hz 高耐用架構", usage: "大型體育館、演出舞台、商場大型視覺看板" }
       ],
       venues: ["學校禮堂", "酒店宴會廳", "婚慶電視牆", "購物中心", "售票大廳", "演出舞台"]
     },
@@ -124,85 +84,43 @@ window.SGC_DATA = {
         "專為戶外強光與全天候環境設計，高亮度輸出在直射陽光下仍清晰耀眼，適用於大型娛樂廣場、體育競賽場館、機場車站與建築外牆看板。",
       image: "assets/images/showcase-stage-av.jpg",
       pitches: [
-        {
-          code: "P2.5",
-          spacing: "2.5 mm",
-          distance: "2.5 – 12 公尺",
-          brightness: "4,500 – 5,000 nits",
-          refresh: "IP65 防護 / ≥ 3840 Hz",
-          usage: "半戶外精品櫥窗、近距離戶外形象牆、智慧商街數位看板"
-        },
-        {
-          code: "P3",
-          spacing: "3.0 mm",
-          distance: "3 – 15 公尺",
-          brightness: "4,500 – 5,500 nits",
-          refresh: "IP65 防護 / 高對比面罩",
-          usage: "園區廣場舞台、品牌旗艦店外牆、接待中心戶外屏"
-        },
-        {
-          code: "P4",
-          spacing: "4.0 mm",
-          distance: "4 – 20 公尺",
-          brightness: "5,000 – 5,500 nits",
-          refresh: "IP65 全天候防水防塵",
-          usage: "大型娛樂廣場、車站入口看板、戶外活動演出電視牆"
-        },
-        {
-          code: "P5",
-          spacing: "5.0 mm",
-          distance: "5 – 25 公尺",
-          brightness: "5,500 – 6,000 nits",
-          refresh: "IP65 節能散熱箱體",
-          usage: "體育競賽場館、企業園區門口大型顯示屏、商場外牆"
-        },
-        {
-          code: "P6",
-          spacing: "6.0 mm",
-          distance: "6 – 30 公尺",
-          brightness: "5,500 – 6,500 nits",
-          refresh: "IP65 抗風雨結構",
-          usage: "大型廣場看板、機場與交通樞紐資訊顯示牆"
-        },
-        {
-          code: "P8",
-          spacing: "8.0 mm",
-          distance: "8 – 40 公尺",
-          brightness: "6,000 – 7,000 nits",
-          refresh: "IP65 遠距高亮度輸出",
-          usage: "大型戶外廣告牆、體育館記分與轉播主屏"
-        },
-        {
-          code: "P10",
-          spacing: "10.0 mm",
-          distance: "10 – 50+ 公尺",
-          brightness: "6,500 – 7,500 nits",
-          refresh: "IP65 超遠距高穩定顯示",
-          usage: "建築外牆巨型電視牆、高速公路與大型地標看板"
-        }
+        { code: "P2.5", spacing: "2.5 mm", distance: "2.5 – 12 公尺", brightness: "4,500 – 5,000 nits", refresh: "IP65 防護 / ≥ 3840 Hz", usage: "半戶外精品櫥窗、近距離戶外形象牆、智慧商街數位看板" },
+        { code: "P3", spacing: "3.0 mm", distance: "3 – 15 公尺", brightness: "4,500 – 5,500 nits", refresh: "IP65 防護 / 高對比面罩", usage: "園區廣場舞台、品牌旗艦店外牆、接待中心戶外屏" },
+        { code: "P4", spacing: "4.0 mm", distance: "4 – 20 公尺", brightness: "5,000 – 5,500 nits", refresh: "IP65 全天候防水防塵", usage: "大型娛樂廣場、車站入口看板、戶外活動演出電視牆" },
+        { code: "P5", spacing: "5.0 mm", distance: "5 – 25 公尺", brightness: "5,500 – 6,000 nits", refresh: "IP65 節能散熱箱體", usage: "體育競賽場館、企業園區門口大型顯示屏、商場外牆" },
+        { code: "P6", spacing: "6.0 mm", distance: "6 – 30 公尺", brightness: "5,500 – 6,500 nits", refresh: "IP65 抗風雨結構", usage: "大型廣場看板、機場與交通樞紐資訊顯示牆" },
+        { code: "P8", spacing: "8.0 mm", distance: "8 – 40 公尺", brightness: "6,000 – 7,000 nits", refresh: "IP65 遠距高亮度輸出", usage: "大型戶外廣告牆、體育館記分與轉播主屏" },
+        { code: "P10", spacing: "10.0 mm", distance: "10 – 50+ 公尺", brightness: "6,500 – 7,500 nits", refresh: "IP65 超遠距高穩定顯示", usage: "建築外牆巨型電視牆、高速公路與大型地標看板" }
       ],
       venues: ["大型娛樂廣場", "體育場館", "競賽場館", "機場與車站", "建築外牆看板", "戶外演出舞台"]
     }
   },
 
-  ledVenuesAll: [
-    "購物中心", "銀行與金融機構", "企業事業單位", "體育場館", "競賽場館",
-    "展場與展館", "售票大廳", "接待大廳", "多功能室", "酒店與宴會廳",
-    "企業會議室", "大型商場", "學校與禮堂", "機場與車站", "證券中心",
-    "指揮監控中心", "大型娛樂廣場", "婚慶與演出 LED 電視牆"
-  ],
-
   categories: [
     { id: "all", label: "全部產品" },
+    { id: "led", label: "LED電視牆" },
     { id: "audio", label: "音響" },
     { id: "lighting", label: "燈光" },
-    { id: "projector", label: "投影機" },
-    { id: "led", label: "LED電視牆" },
     { id: "conference", label: "會議系統" },
+    { id: "projector", label: "投影機" },
     { id: "cable", label: "各類線材" }
   ],
 
   productMenu: [
+    {
+      id: "led",
+      label: "LED電視牆",
+      href: "products.html?cat=led",
+      children: [
+        { label: "LED電視牆 全系列型號", href: "products.html?cat=led&sub=" + encodeURIComponent("LED電視牆") },
+        { label: "室內小間距 P1.2", href: "product.html?id=led-fine-p12" },
+        { label: "室內小間距 P1.5", href: "product.html?id=led-fine-p15" },
+        { label: "室內小間距 P1.8", href: "product.html?id=led-fine-p18" },
+        { label: "室內全彩 P2 / P2.5 / P3 / P4", href: "product.html?id=led-indoor-p25" },
+        { label: "戶外全彩 P2.5 – P10", href: "product.html?id=led-outdoor-full" },
+        { label: "LED 規格選型與試算專區", href: "led-wall.html" }
+      ]
+    },
     {
       id: "audio",
       label: "音響",
@@ -231,21 +149,6 @@ window.SGC_DATA = {
       ]
     },
     {
-      id: "projector",
-      label: "投影機",
-      href: "products.html?cat=projector",
-      children: []
-    },
-    {
-      id: "led",
-      label: "LED電視牆",
-      href: "products.html?cat=led",
-      children: [
-        { label: "LED電視牆", href: "products.html?cat=led&sub=" + encodeURIComponent("LED電視牆") },
-        { label: "LED 規格選型與試算", href: "led-wall.html" }
-      ]
-    },
-    {
       id: "conference",
       label: "會議系統",
       href: "products.html?cat=conference",
@@ -254,6 +157,12 @@ window.SGC_DATA = {
         { label: "SGC 會議系統", href: "products.html?cat=conference&sub=" + encodeURIComponent("SGC 會議系統") },
         { label: "電子桌牌", href: "products.html?cat=conference&sub=" + encodeURIComponent("電子桌牌") }
       ]
+    },
+    {
+      id: "projector",
+      label: "投影機",
+      href: "products.html?cat=projector",
+      children: []
     },
     {
       id: "cable",
@@ -266,172 +175,269 @@ window.SGC_DATA = {
   ],
 
   products: [
-    // --- LED 電視牆 ---
+    /* ======================================================================
+       LED 電視牆 (8 models)
+       ====================================================================== */
     {
-      id: "led-fine-pitch",
-      name: "室內小間距全彩 LED 電視牆 (P1.2 / P1.5 / P1.8)",
+      id: "led-fine-p12",
+      name: "SGC 室內小間距 LED 電視牆 P1.2",
       brand: "SGC LED",
       category: "led",
       subcategory: "LED電視牆",
-      featured: true,
-      summary: "近距離超高解析無縫拼接，適合指揮監控中心、企業旗艦會議室、接待大廳與精密展館。",
-      highlights: ["點間距 P1.2 / P1.5 / P1.8", "無縫拼接零邊框", "高刷新低反光"],
+      image: "assets/images/hero-led-wall.jpg",
+      summary: "1.2mm 超微點間距旗艦型號，近距離觀看毫無顆粒感，專為指揮監控中心與企業董事會議室打造。",
+      highlights: ["點間距 1.2 mm", "最佳觀距 1.2–3.5m", "≥ 3840 Hz 高刷新"],
       specs: [
-        "型號選擇：P1.2 / P1.5 / P1.8（點間距越小，像素密度越高、畫面越細膩）",
-        "適用場域：指揮監控中心、企業會議室、銀行、證券中心、展場展館、接待大廳",
-        "系統服務：含結構評估、視訊處理器整合、現場施工安裝與完整色彩校準測試"
+        "點間距規格：P1.2（相鄰燈珠中心距 1.2 mm，像素密度極高）",
+        "建議最佳觀賞距離：1.2 – 3.5 公尺",
+        "亮度與刷新率：600 – 800 nits、≥ 3840 Hz 攝影無水波紋",
+        "適用場域：指揮監控中心、企業董事會議室、銀行與證券中心、精品旗艦展廳",
+        "整合服務：含現場場勘、鋼構安裝、視訊處理器整合與色彩均勻校準"
       ]
     },
     {
-      id: "led-indoor-full",
-      name: "室內全彩 LED 電視牆 (P2 / P2.5 / P3 / P4)",
+      id: "led-fine-p15",
+      name: "SGC 室內小間距 LED 電視牆 P1.5",
       brand: "SGC LED",
       category: "led",
       subcategory: "LED電視牆",
-      featured: true,
-      summary: "高飽和色彩與廣視角表現，專為學校禮堂、飯店宴會廳、婚慶舞台與購物中心打造。",
-      highlights: ["點間距 P2 / P2.5 / P3 / P4", "宴會與禮堂主力", "支援聲光同步整合"],
+      image: "assets/images/hero-led-wall.jpg",
+      summary: "1.5mm 高解析無縫拼接 LED 顯示牆，完美平衡超清畫質與企業專案預算。",
+      highlights: ["點間距 1.5 mm", "最佳觀距 1.5–5m", "高灰階廣視角"],
       specs: [
-        "型號選擇：P2 / P2.5 / P3 / P4",
-        "適用場域：學校禮堂、多功能室、酒店宴會廳、婚慶電視牆、演出舞台、商場與售票大廳",
-        "系統整合：可搭配 SGC 舞台燈光、PA 音響與會議系統一站式規劃施工"
+        "點間距規格：P1.5（相鄰燈珠中心距 1.5 mm）",
+        "建議最佳觀賞距離：1.5 – 5 公尺",
+        "亮度與刷新率：600 – 800 nits、≥ 3840 Hz 高灰階顯示",
+        "適用場域：企業總部接待大廳、大型會議簡報廳、銀行、證券中心、展場展館"
+      ]
+    },
+    {
+      id: "led-fine-p18",
+      name: "SGC 室內小間距 LED 電視牆 P1.8",
+      brand: "SGC LED",
+      category: "led",
+      subcategory: "LED電視牆",
+      image: "assets/images/showcase-led-lobby.jpg",
+      summary: "1.8mm 室內小間距熱門主力型號，廣泛導入預售屋接待中心、圖書館與多功能視聽室。",
+      highlights: ["點間距 1.8 mm", "最佳觀距 1.8–6m", "無縫嵌入裝潢"],
+      specs: [
+        "點間距規格：P1.8（相鄰燈珠中心距 1.8 mm）",
+        "建議最佳觀賞距離：1.8 – 6 公尺",
+        "亮度與刷新率：600 – 900 nits、≥ 3840 Hz 高對比廣視角",
+        "適用場域：預售屋展示中心、圖書館、文化展館、多功能視聽室與企業簡報廳"
+      ]
+    },
+    {
+      id: "led-indoor-p2",
+      name: "SGC 室內全彩 LED 電視牆 P2",
+      brand: "SGC LED",
+      category: "led",
+      subcategory: "LED電視牆",
+      image: "assets/images/showcase-led-lobby.jpg",
+      summary: "2.0mm 室內全彩主力機型，色彩飽和均勻，適合大型會議廳、飯店宴會廳與商場形象主牆。",
+      highlights: ["點間距 2.0 mm", "最佳觀距 2–8m", "800–1000 nits"],
+      specs: [
+        "點間距規格：P2（相鄰燈珠中心距 2.0 mm）",
+        "建議最佳觀賞距離：2 – 8 公尺",
+        "亮度與刷新率：800 – 1,000 nits、≥ 3840 Hz 穩定顯示",
+        "適用場域：大型會議廳、酒店宴會廳、精品商場、學校多功能室"
+      ]
+    },
+    {
+      id: "led-indoor-p25",
+      name: "SGC 室內全彩 LED 電視牆 P2.5",
+      brand: "SGC LED",
+      category: "led",
+      subcategory: "LED電視牆",
+      image: "assets/images/showcase-led-lobby.jpg",
+      summary: "2.5mm 高 CP 值室內全彩規格，為學校禮堂、演講廳與婚慶 LED 電視牆最受歡迎的型號。",
+      highlights: ["點間距 2.5 mm", "禮堂婚慶主力", "支援聲光同步"],
+      specs: [
+        "點間距規格：P2.5（相鄰燈珠中心距 2.5 mm）",
+        "建議最佳觀賞距離：2.5 – 10 公尺",
+        "亮度與刷新率：800 – 1,000 nits、廣視角色彩一致",
+        "適用場域：學校禮堂、演講廳、婚慶 LED 電視牆、企業教育訓練中心"
+      ]
+    },
+    {
+      id: "led-indoor-p3",
+      name: "SGC 室內全彩 LED 電視牆 P3",
+      brand: "SGC LED",
+      category: "led",
+      subcategory: "LED電視牆",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "3.0mm 大尺寸室內演藝與中庭主牆首選，兼顧高亮度表現與極佳維護便利性。",
+      highlights: ["點間距 3.0 mm", "最佳觀距 3–12m", "900–1200 nits"],
+      specs: [
+        "點間距規格：P3（相鄰燈珠中心距 3.0 mm）",
+        "建議最佳觀賞距離：3 – 12 公尺",
+        "亮度範圍：900 – 1,200 nits",
+        "適用場域：大型宴會廳、購物中心中庭、舞台背景電視牆、售票大廳"
+      ]
+    },
+    {
+      id: "led-indoor-p4",
+      name: "SGC 室內全彩 LED 電視牆 P4",
+      brand: "SGC LED",
+      category: "led",
+      subcategory: "LED電視牆",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "4.0mm 大型場館室內全彩顯示屏，高耐用箱體結構適合體育館與大型演出舞台。",
+      highlights: ["點間距 4.0 mm", "最佳觀距 4–16m", "高耐用架構"],
+      specs: [
+        "點間距規格：P4（相鄰燈珠中心距 4.0 mm）",
+        "建議最佳觀賞距離：4 – 16 公尺",
+        "亮度範圍：1,000 – 1,200 nits",
+        "適用場域：大型體育館、競賽場館、演出舞台與大型商場視覺看板"
       ]
     },
     {
       id: "led-outdoor-full",
-      name: "戶外高亮防水全彩 LED 電視牆 (P2.5 – P10)",
+      name: "SGC 戶外全彩防水 LED 電視牆 (P2.5 – P10)",
       brand: "SGC LED",
       category: "led",
       subcategory: "LED電視牆",
-      featured: false,
-      summary: "全天候防水防塵與日照級高亮度輸出，滿足體育場館、大型廣場、車站與建築外牆需求。",
-      highlights: ["P2.5 / P3 / P4 / P5 / P6 / P8 / P10", "日照高亮清晰", "全天候防護"],
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "全天候 IP65 防塵防水與日照級高亮度輸出，滿足大型娛樂廣場、車站、機場與建築外牆看板。",
+      highlights: ["P2.5/P3/P4/P5/P6/P8/P10", "4500–7500 nits", "IP65 全天候防護"],
       specs: [
-        "型號選擇：P2.5 / P3 / P4 / P5 / P6 / P8 / P10",
-        "適用場域：大型娛樂廣場、體育場館、競賽場館、機場、車站、戶外演出與商業外牆",
-        "工程保障：客製化鋼構安裝、防水防塵設計與長效售後維護"
+        "常用型號：戶外全彩 P2.5、P3、P4、P5、P6、P8、P10 全系列供應",
+        "亮度表現：4,500 – 7,500 nits 強光日照清晰可視",
+        "防護等級：IP65 防水防塵抗風雨箱體設計",
+        "適用場域：大型娛樂廣場、體育場館、競賽場館、機場、車站、戶外演出與商業外牆"
       ]
     },
 
-    // --- 音響：混音機 ---
+    /* ======================================================================
+       音響 > 混音機 (7 models)
+       ====================================================================== */
     {
       id: "qsc-touchmix-8",
-      name: "QSC TouchMix-8 數位混音機",
+      name: "QSC TOUCH MIX-8 數位混音機",
       brand: "QSC",
       category: "audio",
       subcategory: "混音機",
-      featured: false,
-      summary: "8 組 MIC/LINE + 2 組立體輸入，內建 4 組 DSP 與 Wi-Fi 行動裝置遙控。",
-      highlights: ["8+2 通道", "4 組 DSP 效果器", "Wi-Fi 行動遙控"],
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "8 組 MIC/LINE + 2 組立體線性輸入，內建 4 組 DSP 效果器與 Wi-Fi 行動裝置遙控。",
+      highlights: ["8+2 通道輸入", "4 組 DSP 效果器", "Wi-Fi 行動遙控"],
       specs: [
         "輸入通道：8 組 MIC/LINE 輸入 + 2 組立體線性 LINE 輸入",
-        "音訊處理：每軌 4 頻段參數 EQ、高低通濾波、音頻閘、壓縮器與 48V 幻象電源",
-        "群組控制：8 組 DCA、8 組 MUTE GROUP、1/3 音程 GEQ / 限制器 / 延遲 / 陷波",
-        "遠端控制：內附 USB Wi-Fi 轉接器，支援行動裝置無線遙控"
+        "音訊等化：每軌 4 頻段參數 EQ、高低通濾波、音頻閘與壓縮器",
+        "效果與輸出處理：4 組 DSP、1/3 音程 GEQ、限制器、延遲與陷波濾波",
+        "群組與供電：8 組 DCA、8 組 MUTE GROUP、每軌獨立 48V 幻象電源",
+        "遠端遙控：隨附 USB Wi-Fi 轉接器，支援平板／手機無線遙控"
       ]
     },
     {
       id: "qsc-touchmix-16",
-      name: "QSC TouchMix-16 數位混音機",
+      name: "QSC TOUCHMIX-16 數位混音機",
       brand: "QSC",
       category: "audio",
       subcategory: "混音機",
-      featured: false,
-      summary: "16 組 MIC/LINE + 2 組立體輸入，兼具精巧機身與專業現場混音能力。",
-      highlights: ["16+2 通道", "每軌 48V 幻象電源", "內建 4 組 DSP"],
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "16 組 MIC/LINE + 2 組立體輸入，精巧體積蘊含完整現場調音與無線遙控機能。",
+      highlights: ["16+2 通道輸入", "每軌 48V 幻象電源", "4 組 DSP + Wi-Fi"],
       specs: [
         "輸入通道：16 組 MIC/LINE 輸入 + 2 組立體線性 LINE 輸入",
-        "處理機能：4 頻段參數 EQ、高低通濾波、音頻閘、壓縮器、1/3 音程 GEQ",
-        "控制機能：8 DCA、8 MUTE GROUP、支援 Wi-Fi 行動裝置無線操作"
+        "音訊處理：4 頻段參數 EQ、高低通濾波、音頻閘、壓縮器與 1/3 音程 GEQ",
+        "群組控制：8 DCA、8 MUTE GROUP、4 組 DSP 效果器、每軌 48V 幻象電源",
+        "遠端操控：支援 Wi-Fi 行動裝置無線控制（附 USB Wi-Fi 轉接器）"
       ]
     },
     {
       id: "qsc-touchmix-30-pro",
-      name: "QSC TouchMix-30 Pro 旗艦數位混音機",
+      name: "QSC TOUCHMIX-30 PRO 旗艦數位混音機",
       brand: "QSC",
       category: "audio",
       subcategory: "混音機",
-      featured: true,
-      summary: "32 通道輸入配備 10 吋彩色觸控螢幕、120 組預設與空間調校反回饋精靈。",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "32 通道輸入配備 10 吋彩色觸控螢幕、120 組預設參數與反回饋／空間調校精靈。",
       highlights: ["32 通道輸入", "10 吋彩色觸控", "6 組 DSP / DAW 支援"],
       specs: [
         "輸入配置：32 組輸入（24 MIC/LINE + 6 LINE + 1 立體 USB 放音）",
-        "介面與智慧功能：10 吋彩色觸控螢幕、120 組預設參數、反回饋與空間調校精靈",
-        "群組與擴充：8 DCA / 8 MUTE / 8 SUB GROUP、6 組 DSP、支援 DAW 介面與機櫃安裝"
+        "觸控與預設：10 吋彩色電容觸控螢幕、內建 120 組專業預設參數",
+        "智慧調校：內建反回饋精靈與空間聲學調校功能",
+        "群組與擴充：8 DCA / 8 MUTE / 8 SUB GROUP、6 組 DSP、Wi-Fi 遠端控制、支援 DAW 與機櫃安裝"
       ]
     },
     {
       id: "cv-cvm8",
-      name: "CERWIN-VEGA CVM8 混音機",
+      name: "CERWIN-VEGA CVM8 8 通道混音機",
       brand: "CERWIN-VEGA",
       category: "audio",
       subcategory: "混音機",
-      featured: false,
-      summary: "8 通道前級混音機，整合 3 段 EQ、藍牙播放、USB/SD 錄放與高品質 DSP。",
-      highlights: ["8 通道前級", "藍牙 + USB/SD", "內建 DSP"],
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "8 通道前級混音機，整合 3 段 EQ、高通濾波壓縮器、USB/SD 錄放與藍牙播放。",
+      highlights: ["8 通道前級", "藍牙 + USB/SD 錄放", "高品質 DSP"],
       specs: [
-        "通道配置：8 通道前級混音機",
-        "功能特色：3 段 EQ、高通濾波與可調壓縮器、USB/SD 錄放、藍牙播放器與高品質 DSP"
+        "輸入架構：8 通道前級混音機",
+        "音訊處理：3 段 EQ、高通濾波與可調壓縮器、高品質內建 DSP",
+        "多媒體播放：內建 USB/SD 錄放介面與藍牙無線播放器"
       ]
     },
     {
       id: "cv-cvm10",
-      name: "CERWIN-VEGA CVM10 混音機",
+      name: "CERWIN-VEGA CVM10 10 通道混音機",
       brand: "CERWIN-VEGA",
       category: "audio",
       subcategory: "混音機",
-      featured: false,
-      summary: "10 通道前級混音機，具備藍牙串流、USB/SD 錄放與高通濾波壓縮器。",
-      highlights: ["10 通道前級", "3 段 EQ", "藍牙與 DSP"],
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "10 通道前級混音機，結合藍牙串流、USB/SD 錄放與高通濾波可調壓縮器。",
+      highlights: ["10 通道前級", "3 段 EQ + 壓縮器", "內建藍牙與 DSP"],
       specs: [
-        "通道配置：10 通道前級混音機",
-        "功能特色：3 段 EQ、高通濾波、可調壓縮器、USB/SD 錄放、藍牙播放器、高品質 DSP"
+        "輸入架構：10 通道前級混音機",
+        "音訊處理：3 段 EQ、高通濾波、可調壓縮器、高品質 DSP 效果器",
+        "多媒體介面：USB/SD 錄放功能與藍牙播放"
       ]
     },
     {
       id: "cv-cvm12",
-      name: "CERWIN-VEGA CVM12 混音機",
+      name: "CERWIN-VEGA CVM12 12 通道混音機",
       brand: "CERWIN-VEGA",
       category: "audio",
       subcategory: "混音機",
-      featured: false,
-      summary: "12 通道前級混音機，適用於中小型活動場地、餐廳與多功能會議空間。",
-      highlights: ["12 通道前級", "可調壓縮器", "USB/SD + 藍牙"],
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "12 通道前級混音機，適用於中小型活動場地、餐廳駐唱與多功能會議室。",
+      highlights: ["12 通道前級", "USB/SD 錄放", "藍牙 + 高品質 DSP"],
       specs: [
-        "通道配置：12 通道前級混音機",
-        "功能特色：3 段 EQ、高通濾波與可調壓縮器、USB/SD 錄放、藍牙播放、內建高品質 DSP"
+        "輸入架構：12 通道前級混音機",
+        "音訊處理：3 段 EQ、高通濾波、可調壓縮器、高品質 DSP",
+        "多媒體機能：支援 USB/SD 錄音播放與藍牙無線播放"
       ]
     },
     {
       id: "cv-cvm16",
-      name: "CERWIN-VEGA CVM16 混音機",
+      name: "CERWIN-VEGA CVM16 16 通道混音機",
       brand: "CERWIN-VEGA",
       category: "audio",
       subcategory: "混音機",
-      featured: false,
-      summary: "16 通道前級混音機，提供完整多軌擴充與整合式藍牙/DSP 音效處理。",
-      highlights: ["16 通道前級", "高品質 DSP", "多源輸入整合"],
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "16 通道前級混音機，滿足多麥克風與樂器同步混音，內建藍牙與專業 DSP。",
+      highlights: ["16 通道前級", "高通濾波壓縮", "藍牙 / USB / SD"],
       specs: [
-        "通道配置：16 通道前級混音機",
-        "功能特色：3 段 EQ、高通濾波與可調壓縮器、USB/SD 錄放、藍牙播放器、高品質 DSP"
+        "輸入架構：16 通道前級混音機",
+        "音訊處理：3 段 EQ、高通濾波與可調壓縮器、高品質 DSP",
+        "多媒體播放：內建 USB/SD 錄放模組與藍牙播放器"
       ]
     },
 
-    // --- 音響：擴大機 ---
+    /* ======================================================================
+       音響 > 擴大機 (9 models)
+       ====================================================================== */
     {
       id: "onkyo-tx-rz70",
       name: "ONKYO TX-RZ70 11.2 聲道旗艦環繞擴大機",
       brand: "ONKYO",
       category: "audio",
       subcategory: "擴大機",
-      featured: true,
-      summary: "11.2 聲道 Class AB 旗艦擴大機，搭載 ESS Sabre DAC、THX 與 IMAX Enhanced 認證。",
-      highlights: ["11.2 聲道 Class AB", "Dirac Live / Auro-3D", "8K HDMI 2.1"],
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "11.2 聲道 Class AB 旗艦環繞擴大機，搭載 ESS Sabre DAC、IMAX Enhanced、THX 與 Dirac Live。",
+      highlights: ["11.2 聲道 Class AB", "ESS Sabre DAC", "7 入 3 出 8K HDMI 2.1"],
       specs: [
-        "輸出功率：140W × 11 (8Ω) / 210W (6Ω)，Class AB 放大架構",
-        "音訊認證：ESS Sabre DAC、IMAX Enhanced、THX 認證、Dirac Live、Auro-3D、Roon Ready",
-        "影像介面：7 組 HDMI 輸入 / 3 組輸出（支援 eARC、8K/4K、HDMI 2.1）",
-        "尺寸重量：435 × 201.5 × 480 mm / 22 kg"
+        "聲道與輸出：11.2 聲道 Class AB、140W × 11 (8Ω) / 210W (6Ω)",
+        "解碼與認證：ESS Sabre DAC、IMAX Enhanced、THX 認證、Dirac Live、Auro-3D、Roon Ready",
+        "影音介面：7 組 HDMI 輸入 / 3 組輸出（支援 eARC、8K/4K、HDMI 2.1）",
+        "尺寸與重量：435 × 201.5 × 480 mm / 22 kg"
       ]
     },
     {
@@ -440,87 +446,88 @@ window.SGC_DATA = {
       brand: "ONKYO",
       category: "audio",
       subcategory: "擴大機",
-      featured: false,
-      summary: "9.2 聲道強勁輸出 250W/ch (6Ω)，為高階劇院與視聽室提供充沛推力。",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "9.2 聲道高電流劇院核心，單聲道輸出達 250W (6Ω)，輕鬆駕馭大型落地主喇叭。",
       highlights: ["9.2 聲道", "250W/ch (6Ω)", "14 kg 紮實機體"],
       specs: [
         "聲道與功率：9.2 聲道、250W/ch (6Ω) / 120W/ch (8Ω)",
-        "功耗與尺寸：850W 功耗、435 × 201.5 × 398 mm / 14 kg"
+        "電源功耗：850W 額定功耗",
+        "尺寸與重量：435 × 201.5 × 398 mm / 14 kg"
       ]
     },
     {
       id: "onkyo-tx-nr7100",
-      name: "ONKYO TX-NR7100 9.2 聲道劇院擴大機",
+      name: "ONKYO TX-NR7100 9.2 聲道認證劇院擴大機",
       brand: "ONKYO",
       category: "audio",
       subcategory: "擴大機",
-      featured: true,
-      summary: "支援 7.2.2 / 5.2.4 Dolby Atmos、Dirac Live 空間校正與 THX / IMAX Enhanced 認證。",
-      highlights: ["9.2 聲道 220W", "Dirac Live 空間校正", "HDMI 2.1 8K/60p"],
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "支援 7.2.2 / 5.2.4 全景聲、Dirac Live 空間校正、THX / IMAX Enhanced 與 8K HDMI 2.1。",
+      highlights: ["9.2 聲道 220W", "Dirac Live 校正", "8K/60p · 4K/120p"],
       specs: [
-        "聲道與輸出：9.2 聲道 (7.2.2 / 5.2.4)、220W (6Ω, 1ch)",
-        "環繞與校正：Dolby Atmos、DTS:X、IMAX Enhanced、THX 認證、Dirac Live",
-        "串流與介面：HDMI 2.1 (8K/60p、4K/120p、HDR)、Sonos / Chromecast / AirPlay 2 / DTS Play-Fi",
-        "尺寸重量：435 × 173.5 × 379.5 mm / 10.4 kg"
+        "聲道與功率：9.2 聲道 (7.2.2 / 5.2.4)、220W (6Ω, 1ch)",
+        "認證與音效：Dolby Atmos、DTS:X、IMAX Enhanced、THX 認證、Dirac Live",
+        "影像與串流：HDMI 2.1 (8K/60p、4K/120p、HDR)、Sonos / Chromecast / AirPlay 2 / DTS Play-Fi",
+        "尺寸與重量：435 × 173.5 × 379.5 mm / 10.4 kg"
       ]
     },
     {
       id: "onkyo-tx-nr6100",
-      name: "ONKYO TX-NR6100 7.2 聲道 THX 擴大機",
+      name: "ONKYO TX-NR6100 7.2 聲道 THX Select 擴大機",
       brand: "ONKYO",
       category: "audio",
       subcategory: "擴大機",
-      featured: false,
-      summary: "THX Select 認證 7.2 聲道劇院核心，支援 8K/60p、4K/120p VRR 與多平台智慧語音。",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "THX Select 認證 7.2 聲道環繞擴大機，支援 8K/60p、4K/120p VRR 與多平台智慧串流。",
       highlights: ["7.2 聲道 210W", "THX Select 認證", "AirPlay 2 / Sonos"],
       specs: [
-        "聲道與輸出：7.2 聲道、210W (6Ω, 1ch)、THX Select 認證",
-        "影像支援：HDMI 2.1 (8K/60p、4K/120p、VRR)、Dolby Atmos / DTS:X",
+        "聲道與功率：7.2 聲道、210W (6Ω, 1ch)、THX Select 認證",
+        "影音支援：Dolby Atmos / DTS:X、HDMI 2.1 (8K/60p、4K/120p、VRR)",
         "智慧串流：Sonos / Chromecast / AirPlay 2 / DTS Play-Fi / Alexa / Google / Siri",
-        "尺寸重量：435 × 173.5 × 379.5 mm / 9.8 kg"
+        "尺寸與重量：435 × 173.5 × 379.5 mm / 9.8 kg"
       ]
     },
     {
       id: "onkyo-tx-nr6050",
-      name: "ONKYO TX-NR6050 7.2 聲道擴大機",
+      name: "ONKYO TX-NR6050 7.2 聲道劇院擴大機",
       brand: "ONKYO",
       category: "audio",
       subcategory: "擴大機",
-      featured: false,
-      summary: "7.2 聲道均衡劇院擴大機，提供 200W/ch (6Ω) / 90W/ch (8Ω) 穩定輸出。",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "7.2 聲道均衡劇院擴大機，提供 200W/ch (6Ω) / 90W/ch (8Ω) 充沛清澈驅動力。",
       highlights: ["7.2 聲道", "200W/ch (6Ω)", "9.8 kg"],
       specs: [
-        "聲道與輸出：7.2 聲道、200W/ch (6Ω) / 90W/ch (8Ω)",
-        "尺寸重量：435 × 173.5 × 379.5 mm / 9.8 kg"
+        "聲道與功率：7.2 聲道、200W/ch (6Ω) / 90W/ch (8Ω)",
+        "尺寸與重量：435 × 173.5 × 379.5 mm / 9.8 kg"
       ]
     },
     {
       id: "onkyo-tx-nr5100",
-      name: "ONKYO TX-NR5100 7.2 聲道擴大機",
+      name: "ONKYO TX-NR5100 7.2 聲道環繞擴大機",
       brand: "ONKYO",
       category: "audio",
       subcategory: "擴大機",
-      featured: false,
-      summary: "精巧 7.2 聲道劇院選擇，提供 165W/ch (6Ω) / 80W/ch (8Ω) 清晰驅動力。",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "纖薄 7.2 聲道家庭劇院選擇，165W/ch (6Ω) 輸出兼顧現代客廳電視櫃空間。",
       highlights: ["7.2 聲道", "165W/ch (6Ω)", "精巧機身"],
       specs: [
-        "聲道與輸出：7.2 聲道、165W/ch (6Ω) / 80W/ch (8Ω)、490W 功耗",
-        "尺寸重量：435 × 160 × 328 mm / 8.4 kg"
+        "聲道與功率：7.2 聲道、165W/ch (6Ω) / 80W/ch (8Ω)、490W 功耗",
+        "尺寸與重量：435 × 160 × 328 mm / 8.4 kg"
       ]
     },
     {
       id: "onkyo-tx-sr494",
-      name: "ONKYO TX-SR494 7.2 聲道擴大機",
+      name: "ONKYO TX-SR494 7.2 聲道環繞擴大機",
       brand: "ONKYO",
       category: "audio",
       subcategory: "擴大機",
-      featured: false,
-      summary: "7.2 聲道高訊噪比 (109dB) 擴大機，低失真還原細緻劇院聲場。",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "7.2 聲道高訊噪比 (109dB) 劇院擴大機，低失真表現帶來純淨包圍感。",
       highlights: ["7.2 聲道 160W", "SNR 109dB", "THD 0.08%"],
       specs: [
-        "聲道與輸出：7.2 聲道、160W/ch (6Ω) / 80W/ch (8Ω)",
+        "聲道與功率：7.2 聲道、160W/ch (6Ω) / 80W/ch (8Ω)",
         "音訊指標：THD 0.08%、SNR 109dB、AC120V / 490W",
-        "尺寸重量：435 × 160 × 328 mm / 8.2 kg"
+        "尺寸與重量：435 × 160 × 328 mm / 8.2 kg"
       ]
     },
     {
@@ -529,13 +536,13 @@ window.SGC_DATA = {
       brand: "ONKYO",
       category: "audio",
       subcategory: "擴大機",
-      featured: false,
-      summary: "支援 HDMI 2.1a 8K/4K、Vocal Enhancer 與 Klipsch 喇叭優化模式。",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "支援 HDMI 2.1a 8K/4K、Vocal Enhancer 人聲強化與 Klipsch 喇叭優化模式。",
       highlights: ["5.2 聲道 155W", "HDMI 2.1a eARC", "Klipsch 優化模式"],
       specs: [
-        "聲道與輸出：5.2 聲道、155W (6Ω) / 80W (8Ω)、Vocal Enhancer",
+        "聲道與功率：5.2 聲道、155W (6Ω) / 80W (8Ω)、Vocal Enhancer",
         "影像與音效：HDMI 2.1a (4 In / 1 Out eARC, 8K/4K, VRR/QFT/ALLM)、Dolby Atmos / DTS:X / AccuEQ",
-        "尺寸重量：435 × 160 × 328 mm / 8.2 kg"
+        "無線連線與尺寸：內建藍牙、435 × 160 × 328 mm / 8.2 kg"
       ]
     },
     {
@@ -544,43 +551,32 @@ window.SGC_DATA = {
       brand: "ONKYO",
       category: "audio",
       subcategory: "擴大機",
-      featured: false,
-      summary: "支援 4K/60p HDR (Dolby Vision/HDR10/HLG)、Dolby Atmos 與 AccuEQ 校正。",
-      highlights: ["5.2 聲道 155W", "4K HDR / Dolby Vision", "AccuEQ 校正"],
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "支援 4K/60p HDR (Dolby Vision / HDR10 / HLG)、Dolby Atmos 與 AccuEQ 聲學校正。",
+      highlights: ["5.2 聲道 155W", "4K HDR / Dolby Vision", "AccuEQ / AccuReflex"],
       specs: [
-        "聲道與輸出：5.2 聲道、155W/ch (6Ω) / 80W/ch (8Ω)、藍牙連線",
-        "影像與音效：4K/60p HDR (HDR10/HLG/Dolby Vision/BT.2020)、Dolby Atmos / DTS:X / AccuEQ / AccuReflex",
-        "尺寸重量：435 × 160 × 328 mm / 8.2 kg"
+        "聲道與功率：5.2 聲道、155W/ch (6Ω) / 80W/ch (8Ω)、445W 功耗",
+        "影音格式：4K/60p HDR (HDR10/HLG/Dolby Vision/BT.2020)、Dolby Atmos / DTS:X / AccuEQ / AccuReflex",
+        "連線與尺寸：內建藍牙、435 × 160 × 328 mm / 8.2 kg"
       ]
     },
 
-    // --- 音響：PA 音響喇叭 ---
-    {
-      id: "cv-cvp-2153",
-      name: "CERWIN-VEGA CVP-2153 雙 15 吋專業全音域喇叭",
-      brand: "CERWIN-VEGA",
-      category: "audio",
-      subcategory: "PA音響喇叭",
-      featured: true,
-      summary: "2000W 強悍演出級 PA 主喇叭，雙 15 吋低音單體展現 37Hz–20kHz 澎湃動態。",
-      highlights: ["雙 15 吋低音", "2000W 功率", "101dB 高靈敏度"],
-      specs: [
-        "單體與頻響：雙 15 吋低音、37Hz – 20kHz 寬廣頻率響應",
-        "功率與靈敏度：2000W、101dB、4Ω、重量 51 kg"
-      ]
-    },
+    /* ======================================================================
+       音響 > PA音響喇叭 (12 models)
+       ====================================================================== */
     {
       id: "cv-int-152v2",
       name: "CERWIN-VEGA INT-152V2 15 吋二音路全音域喇叭",
       brand: "CERWIN-VEGA",
       category: "audio",
       subcategory: "PA音響喇叭",
-      featured: false,
-      summary: "15 吋二音路全音域 PA 喇叭，環保木合板箱體與 90°×50° 精準擴散角。",
-      highlights: ["15 吋 + 1 吋高音", "90°×50° 擴散角", "Speakon 專業接頭"],
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "15 吋二音路全音域專業 PA 喇叭，環保木合板箱體與 90°×50° 精準號角擴散。",
+      highlights: ["15 吋 + 1 吋高音", "90°×50° 擴散角", "Speakon 接頭"],
       specs: [
-        "架構：15 吋二音路全音域、1 吋高音、90°×50°、Speakon 接頭、環保木合板",
-        "尺寸重量：H781 × WF470 × WB264 × D489 mm / 26.2 kg"
+        "單體與擴散：15 吋二音路全音域、1 吋高音單體、90°×50° 擴散角",
+        "箱體與介面：環保木合板結構、專業 Speakon 接頭",
+        "尺寸與重量：H781 × WF470 × WB264 × D489 mm / 26.2 kg"
       ]
     },
     {
@@ -589,37 +585,119 @@ window.SGC_DATA = {
       brand: "CERWIN-VEGA",
       category: "audio",
       subcategory: "PA音響喇叭",
-      featured: false,
-      summary: "18 吋專業舞台超重低音，強化禮堂、演出與派對場域的低頻能量。",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "18 吋專業舞台超重低音箱，為演藝舞台、禮堂與戶外演出注入深沉低頻能量。",
       highlights: ["18 吋超重低音", "8Ω 阻抗", "4PIN Speakon × 2"],
       specs: [
-        "規格：18 吋超重低音、8Ω、4PIN Speakon 接頭 × 2"
+        "單體規格：18 吋專業超重低音",
+        "阻抗與接頭：8Ω、4PIN Speakon 專業接頭 × 2"
       ]
     },
     {
-      id: "cv-cvxl-series",
-      name: "CERWIN-VEGA CVXL 主動式 PA 喇叭系列 (112 / 115 / 215 / 118S / 218S)",
+      id: "cv-cvp-2153",
+      name: "CERWIN-VEGA CVP-2153 雙 15 吋專業全音域喇叭",
       brand: "CERWIN-VEGA",
       category: "audio",
       subcategory: "PA音響喇叭",
-      featured: true,
-      summary: "高效能 D 類主動式全音域與 18 吋/雙 18 吋超重低音全系列，木質箱體搭配 TourShield 耐磨塗層。",
-      highlights: ["D 類主動式放大", "TourShield 耐磨塗層", "全音域至雙 18 吋超低音"],
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "2000W 演出級旗艦雙 15 吋全音域喇叭，101dB 超高靈敏度展現磅礴現場音壓。",
+      highlights: ["雙 15 吋低音", "2000W 功率", "101dB / 37Hz–20kHz"],
       specs: [
-        "系列型號：CVXL-112 (12吋)、CVXL-115 (15吋)、CVXL-215 (雙15吋)、CVXL-118S (18吋超低音)、CVXL-218S (雙18吋超低音)",
-        "箱體工藝：高密度木製外殼搭配專業巡演級 TourShield 塗層"
+        "單體與頻響：雙 15 吋低音全音域、37Hz – 20kHz",
+        "電氣與重量：2000W、101dB、4Ω、重量 51 kg"
+      ]
+    },
+    {
+      id: "hh-vri-c6",
+      name: "HH VRI-C6 商業空間嵌頂喇叭",
+      brand: "HH AUDIO",
+      category: "audio",
+      subcategory: "PA音響喇叭",
+      image: "assets/images/showcase-conference.jpg",
+      summary: "簡約隱藏式天花板嵌頂喇叭，適用於商場、辦公室、圖書館與會議室均勻擴聲。",
+      highlights: ["嵌頂隱藏安裝", "商空廣播 / BGM", "均勻聲場覆蓋"],
+      specs: [
+        "類型：商業空間專業嵌頂喇叭，適合背景音樂與公共廣播系統整合"
+      ]
+    },
+    {
+      id: "cv-cvxl-112",
+      name: "CERWIN-VEGA CVXL-112 12 吋主動式 PA 喇叭",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "PA音響喇叭",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "12 吋 D 類主動式專業喇叭，木質箱體搭配巡演級 TourShield 耐磨保護塗層。",
+      highlights: ["12 吋 D 類主動式", "木質箱體", "TourShield 塗層"],
+      specs: [
+        "放大架構：高效能 D 類主動式放大模組",
+        "箱體工藝：高密度木製外殼 + 專業 TourShield 耐磨塗層"
+      ]
+    },
+    {
+      id: "cv-cvxl-115",
+      name: "CERWIN-VEGA CVXL-115 15 吋主動式 PA 喇叭",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "PA音響喇叭",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "15 吋 D 類主動式主擴喇叭，兼顧充沛低頻延伸與巡演級堅固木質箱體。",
+      highlights: ["15 吋 D 類主動式", "木質箱體", "TourShield 塗層"],
+      specs: [
+        "放大架構：D 類主動式內建擴大機",
+        "箱體工藝：高強度木質外殼搭配 TourShield 耐磨塗層"
+      ]
+    },
+    {
+      id: "cv-cvxl-215",
+      name: "CERWIN-VEGA CVXL-215 雙 15 吋主動式 PA 喇叭",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "PA音響喇叭",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "雙 15 吋旗艦 D 類主動式全音域喇叭，為大型場地與舞台提供無與倫比的動態餘裕。",
+      highlights: ["雙 15 吋 D 類主動式", "高音壓輸出", "TourShield 塗層"],
+      specs: [
+        "單體與放大：雙 15 吋 D 類主動式全音域系統",
+        "箱體保護：巡演級木質箱體與 TourShield 防刮塗層"
+      ]
+    },
+    {
+      id: "cv-cvxl-118s",
+      name: "CERWIN-VEGA CVXL-118S 18 吋主動式超重低音",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "PA音響喇叭",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "18 吋 D 類主動式專業超重低音，與 CVXL 全音域喇叭完美銜接。",
+      highlights: ["18 吋主動超低音", "D 類高效放大", "舞台低頻基石"],
+      specs: [
+        "類型：18 吋 D 類主動式超重低音喇叭，適用於禮堂、Live 演出與戶外擴聲"
+      ]
+    },
+    {
+      id: "cv-cvxl-218s",
+      name: "CERWIN-VEGA CVXL-218S 雙 18 吋主動式超重低音",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "PA音響喇叭",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "雙 18 吋旗艦 D 類主動超重低音，專為大型廣場與演唱會等級震撼低頻而生。",
+      highlights: ["雙 18 吋主動超低音", "D 類旗艦推力", "大型演出專用"],
+      specs: [
+        "類型：雙 18 吋 D 類主動式旗艦超重低音喇叭"
       ]
     },
     {
       id: "jts-wa1",
-      name: "JTS WA-1 行動式音柱喇叭",
+      name: "JTS WA-1 行動喇叭音柱系統",
       brand: "JTS",
       category: "audio",
       subcategory: "PA音響喇叭",
-      featured: false,
+      image: "assets/images/showcase-stage-av.jpg",
       price: "建議售價 $48,000 / 限時特價 $44,200",
-      summary: "高機動行動擴音音柱系統，標配手握麥克風與專用背袋，適合商演、講座與戶外活動。",
-      highlights: ["特價 $44,200", "標配手握麥克風", "可擴充發射器配件"],
+      summary: "高機動行動擴音音柱，標配手握麥克風與專用背袋，適合商演、講座與戶外活動。",
+      highlights: ["特價 $44,200", "標配手握麥克風", "可選配發射器與後背包"],
       specs: [
         "參考售價：建議售價 NT$48,000 ｜ 限時特價 NT$44,200",
         "標準配備：手握麥克風 × 1、麥克風收納袋 × 1、音柱背袋 × 1",
@@ -632,27 +710,14 @@ window.SGC_DATA = {
       brand: "TEV",
       category: "audio",
       subcategory: "PA音響喇叭",
-      featured: false,
+      image: "assets/images/showcase-conference.jpg",
       price: "參考售價 $15,500",
-      summary: "6.5 吋 80W 同軸喇叭設計，結合數位 DSP 音訊處理與高效鋰電，教學簡報與戶外活動首選。",
-      highlights: ["80W 輸出", "數位 DSP + 同軸喇叭", "高效鋰電池"],
+      summary: "6.5 吋 80W 同軸喇叭結合數位 DSP 與高效鋰電，教學簡報與行動導覽首選。",
+      highlights: ["80W 輸出 / 6.5 吋同軸", "數位 DSP 處理", "高效鋰電"],
       specs: [
         "參考售價：NT$15,500",
-        "核心規格：6.5 吋 80W 手提式無線擴音機",
+        "主要規格：6.5 吋 80W 手提式無線擴音機",
         "六大特色：數位科技、DSP 路線、同軸喇叭、功能齊全、綠色能源、高效鋰電"
-      ]
-    },
-    {
-      id: "hh-vri-c6",
-      name: "HH VRI-C6 商業空間嵌頂喇叭",
-      brand: "HH AUDIO",
-      category: "audio",
-      subcategory: "PA音響喇叭",
-      featured: false,
-      summary: "美觀隱藏式天花板嵌頂喇叭，適用於商場、辦公空間、圖書館與會議室背景廣播。",
-      highlights: ["嵌頂隱藏安裝", "公共廣播 / BGM", "均勻聲場覆蓋"],
-      specs: [
-        "類型：商業與公共空間嵌頂式喇叭，適合天花板均勻擴聲與廣播系統整合"
       ]
     },
     {
@@ -661,24 +726,26 @@ window.SGC_DATA = {
       brand: "SGC",
       category: "audio",
       subcategory: "PA音響喇叭",
-      featured: false,
-      summary: "二音路 2 單體低音反射式壁掛／室內擴聲喇叭，聲音清亮耐聽。",
-      highlights: ["二音路 2 單體", "低音反射式箱體", "商業空間擴聲"],
+      image: "assets/images/showcase-conference.jpg",
+      summary: "二音路 2 單體低音反射式箱體設計，適合會議室、教室與商業空間壁掛擴聲。",
+      highlights: ["二音路 2 單體", "低音反射式箱體", "清晰語音擴聲"],
       specs: [
-        "架構：二音路 2 單體低音反射式設計，適用於教室、會議室與商業空間"
+        "聲學架構：二音路 2 單體低音反射式設計，兼顧語音清晰與音樂耐聽度"
       ]
     },
 
-    // --- 音響：家用音響喇叭 & 重低音 ---
+    /* ======================================================================
+       音響 > 家用音響喇叭 (19 models)
+       ====================================================================== */
     {
       id: "cv-xls215",
       name: "CERWIN-VEGA XLS-215 雙 15 吋三音路落地旗艦",
       brand: "CERWIN-VEGA",
       category: "audio",
       subcategory: "家用音響喇叭",
-      featured: true,
-      summary: "美式經典旗艦三音路落地喇叭，搭載雙 15 吋低音、6.5 吋中音與 1 吋高音，500W 澎湃震撼。",
-      highlights: ["雙 15 吋低音", "500W / 95.3dB", "52.6 kg 旗艦箱體"],
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "雙 15 吋低音＋6.5 吋中音＋1 吋高音旗艦落地喇叭，500W 承受功率與 95.3dB 高靈敏度。",
+      highlights: ["雙 15 吋三音路", "500W / 95.3dB", "52.6 kg 旗艦級"],
       specs: [
         "單體配置：1 吋高音 / 6.5 吋中音 / 雙 15 吋低音三音路落地",
         "頻率響應：45Hz–20kHz (-3dB) / 38Hz–20kHz (-10dB)",
@@ -687,122 +754,389 @@ window.SGC_DATA = {
       ]
     },
     {
-      id: "cv-xls-family",
-      name: "CERWIN-VEGA XLS 系列劇院喇叭 (XLS15 / XLS12 / XLS28 / XLS6)",
+      id: "cv-xls15",
+      name: "CERWIN-VEGA XLS-15 15 吋三音路落地喇叭",
       brand: "CERWIN-VEGA",
       category: "audio",
       subcategory: "家用音響喇叭",
-      featured: false,
-      summary: "涵蓋 15 吋、12 吋、雙 8 吋落地至 6.5 吋書架喇叭，完整建構高動態家庭劇院。",
-      highlights: ["XLS15 (400W)", "XLS12 (300W)", "XLS28 / XLS6 完整陣容"],
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "單 15 吋低音三音路經典落地劇院主喇叭，400W 承受功率展現渾厚美式動感。",
+      highlights: ["單 15 吋三音路", "400W / 92.3dB", "38.5 kg"],
       specs: [
-        "XLS-15：單 15 吋三音路落地、400W、92.3dB、6Ω、38.5 kg",
-        "XLS-12：單 12 吋三音路落地、300W、90.8dB、6Ω、25.4 kg",
-        "XLS-28：雙 8 吋三音路落地、200W、89.8dB、6Ω、19.5 kg",
-        "XLS-6：單 6.5 吋二音路書架、125W、85dB、6Ω、7.2 kg"
+        "架構與功率：單 15 吋三音路落地、400W、92.3dB、6Ω",
+        "尺寸重量：H1030 × W430 × D470 mm / 38.5 kg"
       ]
     },
     {
-      id: "cv-sl-family",
-      name: "CERWIN-VEGA SL 經典劇院系列 (SL-15 / SL-12 / SL-28 / SL-8 / SL-45C / SL-25C / SL-5M)",
+      id: "cv-xls12",
+      name: "CERWIN-VEGA XLS-12 12 吋三音路落地喇叭",
       brand: "CERWIN-VEGA",
       category: "audio",
       subcategory: "家用音響喇叭",
-      featured: false,
-      summary: "全系列落地主聲道、中央聲道與書架環繞喇叭，兼顧空間美學與美式強勁音壓。",
-      highlights: ["15 吋至 5.25 吋全尺寸", "含 SL-45C / SL-25C 中置", "劇院多聲道絕配"],
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "12 吋三音路落地喇叭，300W 動態表現適合中大型客廳與獨立視聽室。",
+      highlights: ["單 12 吋三音路", "300W / 90.8dB", "25.4 kg"],
       specs: [
-        "落地款：SL-15 (15吋 400W 94dB)、SL-12 (12吋 300W 91dB)、SL-28 (雙8吋 300W 89dB)、SL-8 (8吋 150W 89dB)",
-        "中置與書架：SL-45C (4×5.25吋 300W)、SL-25C (雙5吋 150W)、SL-5M (5.25吋 125W 書架)"
+        "架構與功率：單 12 吋三音路落地、300W、90.8dB、6Ω",
+        "尺寸重量：H955 × W350 × D330 mm / 25.4 kg"
       ]
     },
     {
-      id: "cv-la-family",
-      name: "CERWIN-VEGA LA 時尚美聲系列 (LA365 / LA265 / LA44 / LA165 / LA24 / LA14 / LA110)",
+      id: "cv-xls28",
+      name: "CERWIN-VEGA XLS-28 雙 8 吋三音路落地喇叭",
       brand: "CERWIN-VEGA",
       category: "audio",
       subcategory: "家用音響喇叭",
-      featured: false,
-      summary: "現代纖細箱體設計，涵蓋三音路落地、書架與 10 吋主動重低音 LA110，融入現代室內裝潢。",
-      highlights: ["25Hz–20kHz 寬頻響", "含 LA110 主動重低音", "纖細美型落地與書架"],
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "纖細修長雙 8 吋三音路落地設計，兼顧現代居家美感與 200W 強勁低頻。",
+      highlights: ["雙 8 吋三音路", "200W / 89.8dB", "19.5 kg"],
       specs: [
-        "落地三音路：LA365 (6.5吋 300W 25–20kHz)、LA265 (6.5吋 265W 28–20kHz)、LA44 (4吋 280W 26–20kHz)",
-        "書架二音路：LA165 (6.5吋 150W)、LA24 (4吋 150W)、LA14 (4吋 110W)",
-        "主動重低音：LA110 (10吋 200W 峰值、50–200Hz)"
+        "架構與功率：雙 8 吋三音路落地、200W、89.8dB、6Ω",
+        "尺寸重量：H855 × W280 × D310 mm / 19.5 kg"
       ]
     },
     {
-      id: "klipsch-spl-series",
-      name: "Klipsch SPL 重低音系列 (SPL-100 / SPL-120 / SPL-150)",
+      id: "cv-xls6",
+      name: "CERWIN-VEGA XLS-6 6.5 吋二音路書架喇叭",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "家用音響喇叭",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "6.5 吋二音路書架型喇叭，適合搭配 XLS 系列作為環繞聲道或精巧兩聲道鑑賞。",
+      highlights: ["6.5 吋二音路書架", "125W / 85dB", "7.2 kg"],
+      specs: [
+        "架構與功率：單 6.5 吋二音路書架、125W、85dB、6Ω",
+        "尺寸重量：H385 × W200 × D290 mm / 7.2 kg"
+      ]
+    },
+    {
+      id: "cv-sl-15",
+      name: "CERWIN-VEGA SL-15 15 吋三音路落地喇叭",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "家用音響喇叭",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "SL 系列旗艦 15 吋三音路落地喇叭，400W 峰值承受功率與 94dB 高效率表現。",
+      highlights: ["15 吋三音路", "400W 峰值", "94dB 高靈敏度"],
+      specs: [
+        "規格：15 吋三音路落地、400W 峰值、94dB",
+        "尺寸：911 × 422 × 502 mm"
+      ]
+    },
+    {
+      id: "cv-sl-12",
+      name: "CERWIN-VEGA SL-12 12 吋三音路落地喇叭",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "家用音響喇叭",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "經典 12 吋三音路落地主喇叭，300W 峰值與 91dB 靈敏度，飽滿有力。",
+      highlights: ["12 吋三音路", "300W 峰值", "91dB 靈敏度"],
+      specs: [
+        "規格：12 吋三音路落地、300W 峰值、91dB",
+        "尺寸：838 × 356 × 376 mm"
+      ]
+    },
+    {
+      id: "cv-sl-28",
+      name: "CERWIN-VEGA SL-28 雙 8 吋二音路落地喇叭",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "家用音響喇叭",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "窄版雙 8 吋二音路落地設計，300W 峰值輸出輕鬆融入現代客廳劇院。",
+      highlights: ["雙 8 吋二音路", "300W 峰值", "89dB"],
+      specs: [
+        "規格：雙 8 吋二音路落地、300W 峰值、89dB",
+        "尺寸：860 × 249 × 309 mm"
+      ]
+    },
+    {
+      id: "cv-sl-8",
+      name: "CERWIN-VEGA SL-8 8 吋二音路落地喇叭",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "家用音響喇叭",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "精巧 8 吋二音路落地喇叭，150W 輸出與 8Ω 友善阻抗，好推又耐聽。",
+      highlights: ["8 吋二音路落地", "150W / 8Ω", "12.4 kg"],
+      specs: [
+        "規格：單 8 吋二音路落地、150W、89dB、8Ω",
+        "尺寸重量：H762 × W249 × D256 mm / 12.4 kg"
+      ]
+    },
+    {
+      id: "cv-sl-45c",
+      name: "CERWIN-VEGA SL-45C 四單體中央聲道喇叭",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "家用音響喇叭",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "搭載四顆 5.25 吋單體的大型旗艦中置喇叭，300W 能量讓電影對白渾厚逼真。",
+      highlights: ["4 × 5.25 吋單體", "300W / 89dB", "劇院對白核心"],
+      specs: [
+        "規格：4 × 5.25 吋二音路中央聲道、300W、89dB、8Ω",
+        "尺寸重量：H166 × W701 × D178 mm / 8.2 kg"
+      ]
+    },
+    {
+      id: "cv-sl-25c",
+      name: "CERWIN-VEGA SL-25C 雙 5 吋中央聲道喇叭",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "家用音響喇叭",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "精巧型雙 5 吋中央聲道，150W 峰值輸出完美匹配 SL 系列家庭劇院。",
+      highlights: ["雙 5 吋中央聲道", "150W 峰值", "精巧好擺放"],
+      specs: [
+        "規格：雙 5 吋中央聲道、150W 峰值、85dB",
+        "尺寸：166 × 419 × 178 mm"
+      ]
+    },
+    {
+      id: "cv-sl-5m",
+      name: "CERWIN-VEGA SL-5M 5.25 吋二音路書架喇叭",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "家用音響喇叭",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "輕巧 5.25 吋二音路書架與環繞喇叭，單支僅 3kg 便於壁掛或桌面擺放。",
+      highlights: ["5.25 吋書架/環繞", "125W / 8Ω", "輕巧 3 kg"],
+      specs: [
+        "規格：單 5.25 吋二音路書架、125W、85dB、8Ω",
+        "尺寸重量：H276 × W156 × D184 mm / 3 kg"
+      ]
+    },
+    {
+      id: "cv-la365",
+      name: "CERWIN-VEGA LA365 6.5 吋三音路落地喇叭",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "家用音響喇叭",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "LA 系列旗艦纖細三音路落地款，300W 峰值並可下潛至 25Hz 超寬頻響。",
+      highlights: ["6.5 吋三音路", "300W / 25–20kHz", "91dB"],
+      specs: [
+        "規格：6.5 吋三音路落地、300W 峰值、91dB、4–8Ω、25–20kHz",
+        "尺寸：315 × 203 × 1052 mm"
+      ]
+    },
+    {
+      id: "cv-la265",
+      name: "CERWIN-VEGA LA265 6.5 吋三音路落地喇叭",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "家用音響喇叭",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "高顏值纖細三音路落地設計，265W 峰值輸出與 28Hz–20kHz 飽滿頻寬。",
+      highlights: ["6.5 吋三音路", "265W / 28–20kHz", "91dB"],
+      specs: [
+        "規格：6.5 吋三音路落地、265W 峰值、91dB、4–8Ω、28–20kHz",
+        "尺寸：315 × 203 × 977 mm"
+      ]
+    },
+    {
+      id: "cv-la44",
+      name: "CERWIN-VEGA LA44 4 吋三音路纖細落地喇叭",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "家用音響喇叭",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "超修長美型箱體，280W 峰值與 26Hz–20kHz 驚人低頻延伸，融入精品室內設計。",
+      highlights: ["4 吋三音路纖細款", "280W / 26–20kHz", "91dB"],
+      specs: [
+        "規格：4 吋三音路、280W 峰值、91dB、4–8Ω、26–20kHz",
+        "尺寸：235 × 205 × 1035 mm"
+      ]
+    },
+    {
+      id: "cv-la165",
+      name: "CERWIN-VEGA LA165 6.5 吋二音路書架喇叭",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "家用音響喇叭",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "6.5 吋大口徑書架喇叭，150W 峰值與 33Hz–20kHz 豐潤音場。",
+      highlights: ["6.5 吋二音路", "150W / 90dB", "33–20kHz"],
+      specs: [
+        "規格：6.5 吋 2 音路、150W 峰值、90dB、4–8Ω、33–20kHz",
+        "尺寸：315 × 203 × 347 mm"
+      ]
+    },
+    {
+      id: "cv-la24",
+      name: "CERWIN-VEGA LA24 4 吋二音路中央／書架喇叭",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "家用音響喇叭",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "橫置美型 4 吋二音路喇叭，150W 峰值適合 LA 劇院系統中央聲道配置。",
+      highlights: ["4 吋二音路", "150W / 90dB", "35–20kHz"],
+      specs: [
+        "規格：4 吋 2 音路、150W 峰值、90dB、4–8Ω、35–20kHz",
+        "尺寸：265 × 482 × 157 mm"
+      ]
+    },
+    {
+      id: "cv-la14",
+      name: "CERWIN-VEGA LA14 4 吋二音路書架喇叭",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "家用音響喇叭",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "精巧 4 吋二音路書架／環繞喇叭，110W 峰值輕鬆打造居家環繞音場。",
+      highlights: ["4 吋二音路", "110W / 89dB", "35–20kHz"],
+      specs: [
+        "規格：4 吋二音路、110W 峰值、89dB、4–8Ω、35–20kHz",
+        "尺寸：265 × 167 × 265 mm"
+      ]
+    },
+    {
+      id: "cv-la110",
+      name: "CERWIN-VEGA LA110 10 吋主動式重低音",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "家用音響喇叭",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "LA 系列專屬 10 吋主動式重低音，200W 峰值補強 50–200Hz 紮實低頻。",
+      highlights: ["10 吋主動重低音", "200W 峰值", "50–200Hz"],
+      specs: [
+        "規格：10 吋主動式重低音、200W 峰值、50–200Hz",
+        "尺寸：405 × 318 × 450 mm"
+      ]
+    },
+
+    /* ======================================================================
+       音響 > Klipsch重低音喇叭 (3 models) & ELAC重低音喇叭 (1 model)
+       ====================================================================== */
+    {
+      id: "klipsch-spl-100",
+      name: "Klipsch SPL-100 10 吋主動式重低音喇叭",
       brand: "Klipsch",
       category: "audio",
       subcategory: "Klipsch重低音喇叭",
-      featured: false,
-      summary: "標誌性古銅色 Cerametallic 陶瓷金屬低音單體搭配高效率 D 類擴大，最低下潛至 18Hz。",
-      highlights: ["10 / 12 / 15 吋選擇", "最高 800W 峰值", "下潛至 18Hz / 122dB"],
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "標誌性古銅 10 吋 Cerametallic 單體搭配高效 D 類放大，提供 450W 峰值精準低頻。",
+      highlights: ["10 吋 Cerametallic", "200W RMS / 450W 峰值", "27–125Hz / 114dB"],
       specs: [
-        "SPL-100：10 吋 Cerametallic、200W RMS / 450W 峰值、27–125Hz、114dB、16.8 kg",
-        "SPL-120：12 吋 Cerametallic、300W RMS / 600W 峰值、24–125Hz、118dB、20.4 kg",
-        "SPL-150：15 吋 Cerametallic、400W RMS / 800W 峰值、18–125Hz、122dB、34.2 kg"
+        "單體與功率：10 吋 Cerametallic 低音、200W RMS / 450W 峰值 D 類放大",
+        "頻響與音壓：27–125Hz、最大音壓 114dB",
+        "尺寸重量：35.6 × 42.1 × 45.1 cm / 16.8 kg"
+      ]
+    },
+    {
+      id: "klipsch-spl-120",
+      name: "Klipsch SPL-120 12 吋主動式重低音喇叭",
+      brand: "Klipsch",
+      category: "audio",
+      subcategory: "Klipsch重低音喇叭",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "12 吋 Cerametallic 低音搭配 600W 峰值輸出，下潛至 24Hz 帶來電影院級震撼。",
+      highlights: ["12 吋 Cerametallic", "300W RMS / 600W 峰值", "24–125Hz / 118dB"],
+      specs: [
+        "單體與功率：12 吋 Cerametallic 低音、300W RMS / 600W 峰值",
+        "頻響與音壓：24–125Hz、最大音壓 118dB",
+        "尺寸重量：37.4 × 45.1 × 50.6 cm / 20.4 kg"
+      ]
+    },
+    {
+      id: "klipsch-spl-150",
+      name: "Klipsch SPL-150 15 吋旗艦主動式重低音喇叭",
+      brand: "Klipsch",
+      category: "audio",
+      subcategory: "Klipsch重低音喇叭",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "15 吋巨幅 Cerametallic 單體與 800W 峰值推力，深潛 18Hz 呈現 122dB 驚人震撼力。",
+      highlights: ["15 吋旗艦單體", "400W RMS / 800W 峰值", "18–125Hz / 122dB"],
+      specs: [
+        "單體與功率：15 吋 Cerametallic 低音、400W RMS / 800W 峰值",
+        "頻響與音壓：18–125Hz、最大音壓 122dB",
+        "尺寸重量：54.7 × 49.6 × 56.7 cm / 34.2 kg"
       ]
     },
     {
       id: "elac-sub-1020",
-      name: "ELAC SUB-1020 10 吋主動式重低音",
+      name: "ELAC SUB-1020 10 吋主動式重低音喇叭",
       brand: "ELAC",
       category: "audio",
       subcategory: "ELAC重低音喇叭",
-      featured: false,
-      summary: "德國 ELAC 精準低頻美學，搭載 BASH 放大技術，為客廳劇院補足紮實沉穩低頻。",
-      highlights: ["10 吋低音單體", "BASH 放大技術", "37–200Hz 頻響"],
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "德國 ELAC 聲學工藝，搭載高效 BASH 放大架構，為兩聲道與家庭劇院提供沉穩細膩低頻。",
+      highlights: ["10 吋低音單體", "BASH 放大技術", "37–200Hz"],
       specs: [
         "單體與放大：10 吋重低音、BASH 放大電路、120W / 60W",
         "頻響與尺寸：37–200Hz、36.9 × 36.2 × 43.2 cm / 15.2 kg"
       ]
     },
 
-    // --- 音響：麥克風 & 耳機藍牙 ---
+    /* ======================================================================
+       音響 > 麥克風 (12 models)
+       ====================================================================== */
     {
       id: "mipro-act-668",
       name: "MIPRO ACT-668 雙頻道 UHF 無線麥克風組",
       brand: "MIPRO",
       category: "audio",
       subcategory: "麥克風",
-      featured: false,
-      summary: "EIA 標準金屬機箱雙頻道系統，支援 UHF 480–960MHz 寬頻段與 >106dB(A) 超高訊噪比。",
-      highlights: ["雙頻道 UHF 寬頻", "112 預設 + 8 自訂頻率", "SNR > 106dB(A)"],
+      image: "assets/images/showcase-conference.jpg",
+      summary: "EIA 標準金屬機箱雙頻道接收機，UHF 480–960MHz 寬頻段與 >106dB(A) 超高訊噪比。",
+      highlights: ["雙頻道 UHF 寬頻", "112 預設 + 8 自訂", "SNR > 106dB(A)"],
       specs: [
-        "接收機：雙頻道 EIA 標準機箱、UHF 480–960MHz、112 預設頻率 + 8 組自訂",
-        "音訊表現：SNR > 106dB(A)、頻響 50Hz–18kHz",
-        "發射器：手握式 30mW 輸出、140dB SPL、高對比 LCD 顯示"
+        "接收機：雙頻道 EIA 標準機箱、UHF 480–960MHz、112 預設頻率 + 8 自訂頻率",
+        "音訊指標：SNR > 106dB(A)、頻率響應 50Hz – 18kHz",
+        "手握發射器：30mW 輸出、最高 140dB SPL、高對比 LCD 顯示"
       ]
     },
     {
-      id: "mipro-act-series",
-      name: "MIPRO ACT-3 / ACT-5 / ACT-7 / MH-80 無線麥克風系列",
+      id: "mipro-act-3",
+      name: "MIPRO ACT-3 系列無線麥克風",
       brand: "MIPRO",
       category: "audio",
       subcategory: "麥克風",
-      featured: false,
-      summary: "完整涵蓋會議、教學、禮堂到專業舞台演出等級的無線麥克風方案（手握/頭戴/領夾）。",
-      highlights: ["ACT-3 / ACT-5 / ACT-7", "MH-80 無線麥克風", "多種收音頭可選"],
+      image: "assets/images/showcase-conference.jpg",
+      summary: "經典穩定 UHF 無線麥克風系列，支援 ACT 自動選頻對頻，廣泛應用於教室、簡報室與商演。",
+      highlights: ["ACT 自動對頻", "手握/領夾/頭戴可選", "穩定抗干擾"],
       specs: [
-        "涵蓋型號：MIPRO ACT-3 系列、ACT-5 系列、ACT-7 系列、MH-80 無線麥克風",
-        "適用場域：學校禮堂、企業簡報、宗教場館與專業舞台演出"
+        "系列定位：MIPRO ACT-3 系列專業無線麥克風，支援多款發射器與音頭搭配"
       ]
     },
     {
-      id: "jts-wireless-series",
-      name: "JTS 專業無線麥克風系統 (US-A8 / US-A1 / E-7 / RU-901Du / RU-12 / UF-20)",
-      brand: "JTS",
+      id: "mipro-act-5",
+      name: "MIPRO ACT-5 系列無線麥克風",
+      brand: "MIPRO",
       category: "audio",
       subcategory: "麥克風",
-      featured: false,
-      summary: "全系列 JTS 專業無線收發系統，從高 CP 值商用款至巡演級雙頻道系統一應俱全。",
-      highlights: ["6 大系列完整供應", "抗干擾穩定傳輸", "支援頭戴/領夾/鵝頸"],
+      image: "assets/images/showcase-conference.jpg",
+      summary: "進階專業舞台與禮堂用 UHF 無線麥克風系列，優異收音細節與長距離穩定接收。",
+      highlights: ["舞台禮堂級穩定", "ACT 精準對頻", "多頻道同場相容"],
       specs: [
-        "涵蓋型號：US-A8、US-A1 系列、E-7、RU-901Du、RU-12、UF-20 專業無線系統",
-        "配件支援：可依需求搭配手握式、頭戴式、領夾式與鵝頸式麥克風"
+        "系列定位：MIPRO ACT-5 系列專業無線系統，適用於大型會議廳、學校禮堂與演藝舞台"
+      ]
+    },
+    {
+      id: "mipro-act-7",
+      name: "MIPRO ACT-7 系列旗艦無線麥克風",
+      brand: "MIPRO",
+      category: "audio",
+      subcategory: "麥克風",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "巡演與大型演藝場館旗艦無線麥克風系列，支援高密度多頻道同場運作不互擾。",
+      highlights: ["大型演藝旗艦級", "高密度多頻道", "純淨還原人聲"],
+      specs: [
+        "系列定位：MIPRO ACT-7 系列高階專業無線系統，滿足專業劇院與大型活動演出需求"
+      ]
+    },
+    {
+      id: "mipro-mh-80",
+      name: "MIPRO MH-80 無線麥克風",
+      brand: "MIPRO",
+      category: "audio",
+      subcategory: "麥克風",
+      image: "assets/images/showcase-conference.jpg",
+      summary: "高耐用手握式無線麥克風，收音飽滿清晰且握感舒適，適合演講與歌唱演出。",
+      highlights: ["高耐用金屬網頭", "清晰人聲收音", "低手持雜音"],
+      specs: [
+        "型號：MIPRO MH-80 專業無線麥克風"
       ]
     },
     {
@@ -811,191 +1145,562 @@ window.SGC_DATA = {
       brand: "TEV",
       category: "audio",
       subcategory: "麥克風",
-      featured: false,
-      summary: "穩定易用的無線麥克風系統，廣泛應用於教室、簡報室與社區活動中心。",
-      highlights: ["穩定無線傳輸", "教學與會議適用", "好操作高耐用"],
+      image: "assets/images/showcase-conference.jpg",
+      summary: "操作直覺、訊號穩定的無線麥克風系統，廣泛配置於校園教室與社區活動中心。",
+      highlights: ["操作直覺", "穩定無線傳輸", "教學會議首選"],
       specs: [
-        "型號：TEV TR-2020 無線麥克風系統，適用於中小型演講廳與簡報空間"
+        "型號：TEV TR-2020 無線麥克風系統"
       ]
     },
     {
-      id: "cv-mini-bt",
+      id: "jts-us-a8",
+      name: "JTS US-A8 專業無線麥克風系統",
+      brand: "JTS",
+      category: "audio",
+      subcategory: "麥克風",
+      image: "assets/images/showcase-conference.jpg",
+      summary: "JTS 經典無線收發系統，具備優異抗干擾能力與自然清晰的人聲還原。",
+      highlights: ["JTS 專業收發", "穩定抗干擾", "多元配件支援"],
+      specs: [
+        "系統型號：JTS 無線系統 US-A8，可依需求搭配手握、頭戴或領夾式麥克風"
+      ]
+    },
+    {
+      id: "jts-us-a1",
+      name: "JTS US-A1 系列專業無線系統",
+      brand: "JTS",
+      category: "audio",
+      subcategory: "麥克風",
+      image: "assets/images/showcase-conference.jpg",
+      summary: "高可靠性 JTS US-A1 無線麥克風系列，適用於企業會議廳與多功能演講空間。",
+      highlights: ["US-A1 系列", "高可靠性傳輸", "多場域通用"],
+      specs: [
+        "系統型號：JTS 無線系統 US-A1 系列"
+      ]
+    },
+    {
+      id: "jts-e-7",
+      name: "JTS E-7 無線麥克風系統",
+      brand: "JTS",
+      category: "audio",
+      subcategory: "麥克風",
+      image: "assets/images/showcase-conference.jpg",
+      summary: "精巧高性價比無線系統，快速架設並提供純淨穩定的語音收音品質。",
+      highlights: ["E-7 無線系統", "快速部署", "高性價比"],
+      specs: [
+        "系統型號：JTS 無線系統 E-7"
+      ]
+    },
+    {
+      id: "jts-ru-901du",
+      name: "JTS RU-901Du 雙頻道專業無線系統",
+      brand: "JTS",
+      category: "audio",
+      subcategory: "麥克風",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "雙頻道專業機架型無線接收系統，為舞台演出與大型會議提供雙倍穩定保障。",
+      highlights: ["RU-901Du 雙頻道", "機櫃標準安裝", "演出會議皆宜"],
+      specs: [
+        "系統型號：JTS 無線系統 RU-901Du 雙頻道專業系統"
+      ]
+    },
+    {
+      id: "jts-ru-12",
+      name: "JTS RU-12 專業無線麥克風系統",
+      brand: "JTS",
+      category: "audio",
+      subcategory: "麥克風",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "穩定耐用的專業級無線系統，支援多款 JTS 手握、頭戴與領夾發射器。",
+      highlights: ["RU-12 系統", "高動態收音", "堅固耐用"],
+      specs: [
+        "系統型號：JTS 無線系統 RU-12"
+      ]
+    },
+    {
+      id: "jts-uf-20",
+      name: "JTS UF-20 旗艦專業無線系統",
+      brand: "JTS",
+      category: "audio",
+      subcategory: "麥克風",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "JTS 旗艦寬頻巡演級無線系統，專為高要求演出、大型禮堂與專業工程整合打造。",
+      highlights: ["UF-20 旗艦系統", "巡演級抗干擾", "專業工程首選"],
+      specs: [
+        "系統型號：JTS 無線系統 UF-20 旗艦專業系統"
+      ]
+    },
+
+    /* ======================================================================
+       音響 > CERWIN-VEGA 耳機 藍牙喇叭 (3 models)
+       ====================================================================== */
+    {
+      id: "cv-hb1",
+      name: "CERWIN-VEGA HB 1 專業監聽耳罩式耳機",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "CERWIN-VEGA 耳機 藍牙喇叭",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "低阻 24Ω 易驅動耳罩式監聽耳機，10Hz–20kHz 寬頻響與可拆卸卷線設計。",
+      highlights: ["24Ω 低阻易推", "10Hz–20kHz / 96dB", "可拆卸卷線"],
+      specs: [
+        "聲學規格：耳罩式耳機、阻抗 24Ω、頻率響應 10Hz – 20kHz、靈敏度 96dB",
+        "線材設計：配備耐用可拆卸卷線"
+      ]
+    },
+    {
+      id: "cv-hb2",
+      name: "CERWIN-VEGA HB 2 附動圈麥克風專業耳機",
+      brand: "CERWIN-VEGA",
+      category: "audio",
+      subcategory: "CERWIN-VEGA 耳機 藍牙喇叭",
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "專業控台通話與播報耳機，整合 10Hz–22kHz 監聽耳罩與單向動圈麥克風。",
+      highlights: ["內建單向動圈麥克風", "10Hz–22kHz / 24Ω", "315 g"],
+      specs: [
+        "耳機規格：24Ω、10Hz – 22kHz、96dB、重量 315 g",
+        "麥克風規格：單向動圈麥克風、150Ω、-80dB、頻響 100Hz – 12kHz"
+      ]
+    },
+    {
+      id: "cv-mini",
       name: "CERWIN-VEGA MINI 攜帶型藍牙喇叭",
       brand: "CERWIN-VEGA",
       category: "audio",
       subcategory: "CERWIN-VEGA 耳機 藍牙喇叭",
-      featured: false,
-      summary: "藍牙 5.3 與 IPX4 防潑水設計，獨立 20W 低音 + 10W 高音 RMS，續航最長達 14 小時。",
-      highlights: ["藍牙 5.3 / IPX4", "30W RMS 雙單體", "最長 14 小時續航"],
+      image: "assets/images/showcase-hifi.jpg",
+      summary: "藍牙 5.3 與 IPX4 防潑水設計，獨立 20W 低音 + 10W 高音 RMS，最長 14 小時續航。",
+      highlights: ["30W RMS 雙單體", "藍牙 5.3 / IPX4", "最長 14 小時續航"],
       specs: [
-        "聲學輸出：20W 低音 + 10W 高音 RMS、頻響 63Hz–20kHz",
-        "連線續航：藍牙 5.3、4800mAh 電池最長 14 小時播放、USB-C 充電、IPX4 防潑水",
+        "聲學輸出：20W 低音 + 10W 高音 RMS、頻率響應 63Hz – 20kHz",
+        "無線與電力：藍牙 5.3、4800mAh 電池最長 14 小時播放、USB-C 充電、IPX4 防潑水",
         "尺寸重量：183 × 76 × 76 mm / 0.58 kg"
       ]
     },
-    {
-      id: "cv-hb1-hb2",
-      name: "CERWIN-VEGA HB 1 / HB 2 專業監聽耳罩式耳機",
-      brand: "CERWIN-VEGA",
-      category: "audio",
-      subcategory: "CERWIN-VEGA 耳機 藍牙喇叭",
-      featured: false,
-      summary: "高解析低阻 24Ω 耳罩耳機，HB 2 更內建單向動圈麥克風，適合控台監聽與播報。",
-      highlights: ["24Ω 易驅動", "10Hz–22kHz 寬頻", "HB 2 附動圈麥克風"],
-      specs: [
-        "HB 1：耳罩式耳機、24Ω、10Hz–20kHz、96dB、可拆卸卷線",
-        "HB 2：附麥克風專業耳機、24Ω、10Hz–22kHz、96dB、315g；單向動圈麥克風 150Ω / -80dB / 100Hz–12kHz"
-      ]
-    },
 
-    // --- 舞台燈光與特效 ---
+    /* ======================================================================
+       燈光 > 電腦燈 (6 models)
+       ====================================================================== */
     {
-      id: "sgc-moving-head",
-      name: "SGC 電腦搖頭光束／圖案／染色燈系列 (X1 / X5 / S6 / C3 / C4 / S-LED300)",
+      id: "sgc-x1",
+      name: "SGC X1 電腦搖頭光束燈",
       brand: "SGC LIGHTING",
       category: "lighting",
       subcategory: "電腦燈",
-      featured: true,
-      summary: "全系列專業 DMX 電腦搖頭燈，涵蓋光束、圖案與 300W 染色效果，點燃大型舞台與宴會視覺張力。",
-      highlights: ["140W – 300W 全規格", "光束 / 圖案 / 染色", "AC 100–240V 全電壓"],
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "銳利光柱與高速平滑搖頭定位，專為舞台演出、婚宴進場與大型活動營造立體光影。",
+      highlights: ["銳利光束", "高速搖頭掃描", "DMX512 控制"],
       specs: [
-        "光束燈：SGC X1 電腦搖頭光束燈、SGC X5 電腦搖頭光束燈 (180W)",
-        "圖案與 LED 搖頭：SGC S6 LED 電腦搖頭燈 (140W)、SGC C3 (170W)、SGC C4 (260W)",
-        "染色搖頭燈：SGC S-LED300-S-W 染色搖頭燈 (300W)"
+        "型號：SGC X1 電腦搖頭光束燈，支援 DMX512 標準舞台燈控聯動"
       ]
     },
     {
-      id: "sgc-stage-lights",
-      name: "SGC 舞台成像燈 / PAR64 / 追蹤燈系列",
+      id: "sgc-x5",
+      name: "SGC X5 電腦搖頭光束燈 (180W)",
+      brand: "SGC LIGHTING",
+      category: "lighting",
+      subcategory: "電腦燈",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "180W 高亮度搖頭光束燈，支援 AC100–240V 國際全電壓，光束飽滿穿透力強。",
+      highlights: ["180W 高亮光束", "AC100–240V 全電壓", "舞台主力型號"],
+      specs: [
+        "額定功率與電源：180W、AC 100–240V 全電壓輸入",
+        "應用場域：演藝廳、宴會廳、校園禮堂與大型活動舞台"
+      ]
+    },
+    {
+      id: "sgc-s6",
+      name: "SGC S6 LED 電腦搖頭燈 (140W)",
+      brand: "SGC LIGHTING",
+      category: "lighting",
+      subcategory: "電腦燈",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "140W 長壽命高效率 LED 光源電腦搖頭燈，低發熱節能且反應靈敏。",
+      highlights: ["140W LED 光源", "AC90–240V 全電壓", "節能長壽命"],
+      specs: [
+        "功率與電壓：140W LED 光源、AC 90–240V 寬電壓設計"
+      ]
+    },
+    {
+      id: "sgc-s-led300-s-w",
+      name: "SGC S-LED300-S-W 300W 染色搖頭燈",
+      brand: "SGC LIGHTING",
+      category: "lighting",
+      subcategory: "電腦燈",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "300W 高出力均勻舞台染色搖頭燈，快速鋪陳劇院、宴會與大型舞台色彩氛圍。",
+      highlights: ["300W 強勁染色", "AC100–240V", "均勻柔和混色"],
+      specs: [
+        "功率與電壓：300W 高效能染色搖頭燈、AC 100–240V"
+      ]
+    },
+    {
+      id: "sgc-c4",
+      name: "SGC C4 260W 搖頭圖案光束燈",
+      brand: "SGC LIGHTING",
+      category: "lighting",
+      subcategory: "電腦燈",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "260W 多功能圖案光束電腦燈，兼具銳利光束與多樣圖案投射，演出層次豐富。",
+      highlights: ["260W 圖案 + 光束", "AC100–240V", "多功能舞台主力"],
+      specs: [
+        "功率與電壓：260W 搖頭圖案光束燈、AC 100–240V"
+      ]
+    },
+    {
+      id: "sgc-c3",
+      name: "SGC C3 170W 搖頭圖案光束燈",
+      brand: "SGC LIGHTING",
+      category: "lighting",
+      subcategory: "電腦燈",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "170W 輕巧高效圖案光束搖頭燈，適合中小型表演舞台、教會與飯店宴會空間。",
+      highlights: ["170W 圖案光束", "AC100–240V", "輕巧靈活吊掛"],
+      specs: [
+        "功率與電壓：170W 搖頭圖案光束燈、AC 100–240V"
+      ]
+    },
+
+    /* ======================================================================
+       燈光 > 舞台燈 (6 models)
+       ====================================================================== */
+    {
+      id: "sgc-led-profile",
+      name: "SGC LED 成像燈 (150W COB)",
       brand: "SGC LIGHTING",
       category: "lighting",
       subcategory: "舞台燈",
-      featured: false,
-      summary: "涵蓋 150W COB 成像燈、220W/400W LED 追蹤燈、PAR64 36/54 顆及 RGBW 貝殼燈，演藝廳面光標準配備。",
-      highlights: ["150W COB 成像燈", "220W / 400W 追蹤燈", "DMX512 精準控光"],
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "150W COB 高顯色 (CRI>85) 舞台成像面光燈，提供 3200K/6500K 色溫與四種鏡頭角度。",
+      highlights: ["150W COB / CRI > 85", "3200K / 6500K", "19°/26°/36°/50°"],
       specs: [
-        "SGC LED 成像燈：150W COB、3200K/6500K、CRI>85、19°/26°/36°/50°、DMX512",
-        "追蹤燈：SGC LED 220W 追蹤燈 (11–18°, 13kg)、SGC LED FOLLOW 400 追蹤燈 (400W LED)",
-        "PAR64 與貝殼燈：LED PAR64 3W 36 顆 (7CH, 3.8kg) / 54 顆 (360W)、LED 貝殼燈 (15W RGBW, 8CH)"
+        "光源與顯色：150W COB LED、色溫 3200K / 6500K、演色性 CRI > 85",
+        "光學與控制：可選 19° / 26° / 36° / 50° 角度、標準 DMX512 調光控制"
       ]
     },
     {
-      id: "sgc-laser-mlrg500",
+      id: "sgc-led-220w-follow",
+      name: "SGC LED 220W 追蹤燈",
+      brand: "SGC LIGHTING",
+      category: "lighting",
+      subcategory: "舞台燈",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "280W 總功率、11°–18° 變焦光圈與 6500K/3200K 雙色溫切換，13kg 輕量化易操控。",
+      highlights: ["11°–18° 光斑變焦", "6500K / 3200K", "輕量 13 kg"],
+      specs: [
+        "功率與光學：LED 220W 光源（總耗電 280W）、投射角 11° – 18°",
+        "色溫與重量：6500K / 3200K、機身重量 13 kg"
+      ]
+    },
+    {
+      id: "sgc-led-follow-400",
+      name: "SGC LED FOLLOW 400 專業追蹤燈",
+      brand: "SGC LIGHTING",
+      category: "lighting",
+      subcategory: "舞台燈",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "400W 超高亮度 LED 旗艦追蹤燈，滿足大型禮堂、體育館與長距離舞台焦點追光。",
+      highlights: ["400W LED 旗艦光源", "440W 總耗電", "長距離高亮追光"],
+      specs: [
+        "光源與功耗：LED 400W 高亮光源、總耗電 440W，適合中大型演藝廳與典禮活動"
+      ]
+    },
+    {
+      id: "sgc-led-par64-36",
+      name: "SGC LED PAR64 3W 36 顆染色燈",
+      brand: "SGC LIGHTING",
+      category: "lighting",
+      subcategory: "舞台燈",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "R12 / G12 / B12 三原色均勻混色 PAR64 舞台燈，7CH DMX512 控制，僅重 3.8kg。",
+      highlights: ["3W × 36 顆 RGB", "7CH DMX512", "輕巧 3.8 kg"],
+      specs: [
+        "燈珠配置：3W × 36 顆（R12 / G12 / B12）",
+        "控制與重量：7 通道 DMX512 控制、重量 3.8 kg"
+      ]
+    },
+    {
+      id: "sgc-led-par64-54",
+      name: "SGC LED PAR64 3W 54 顆高亮度染色燈",
+      brand: "SGC LIGHTING",
+      category: "lighting",
+      subcategory: "舞台燈",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "54 顆 3W 高亮度舞台 PAR 燈，360W 充沛光通量與 AC100–240V 全電壓支援。",
+      highlights: ["3W × 54 顆", "360W 輸出", "AC100–240V"],
+      specs: [
+        "燈珠與功率：3W × 54 顆 LED、360W、AC 100–240V"
+      ]
+    },
+    {
+      id: "sgc-led-shell",
+      name: "LED 貝殼燈 (15W RGBW)",
+      brand: "SGC LIGHTING",
+      category: "lighting",
+      subcategory: "舞台燈",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "15W RGBW 廣角 (≤150°) 氛圍貝殼燈，支援 8CH DMX512 控制，營造柔美舞台洗牆效果。",
+      highlights: ["15W RGBW 四合一", "≤ 150° 大廣角", "8CH DMX512"],
+      specs: [
+        "光源與角度：15W RGBW LED、投射廣角 ≤ 150°",
+        "控制介面：8 通道 DMX512 舞台控制"
+      ]
+    },
+
+    /* ======================================================================
+       燈光 > 效果燈 (4 models) & 雷射燈 (1) & 煙霧機/鏡球 (4)
+       ====================================================================== */
+    {
+      id: "sgc-effect-light",
+      name: "SGC 舞台效果燈",
+      brand: "SGC LIGHTING",
+      category: "lighting",
+      subcategory: "效果燈",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "多變炫彩舞台效果燈，為派對、KTV、婚宴與活動場域增添動感光影。",
+      highlights: ["炫彩動感光效", "即插即用", "派對與活動必備"],
+      specs: [
+        "型號：SGC 專業舞台效果燈，適合派對、聚會與表演氣氛營造"
+      ]
+    },
+    {
+      id: "sgc-igb-b01-9",
+      name: "SGC IGB-B01-9 小魔球效果燈",
+      brand: "SGC LIGHTING",
+      category: "lighting",
+      subcategory: "效果燈",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "輕巧多面向炫光小魔球，支援聲控、自動、爆閃與遙控操作，快速點燃現場氣氛。",
+      highlights: ["聲控 / 自動 / 爆閃", "附無線遙控", "輕巧好架設"],
+      specs: [
+        "控制模式：支援聲控感應、自動跑馬、爆閃模式與遠端遙控操作"
+      ]
+    },
+    {
+      id: "sgc-igb-b28",
+      name: "SGC IGB-B28 藍光飛碟效果燈",
+      brand: "SGC LIGHTING",
+      category: "lighting",
+      subcategory: "效果燈",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "科幻感藍光飛碟造型多光束效果燈，打造極具張力的星際光影空間。",
+      highlights: ["藍光飛碟造型", "廣覆蓋炫光", "派對氛圍升級"],
+      specs: [
+        "型號：SGC IGB-B28 藍光飛碟效果燈"
+      ]
+    },
+    {
+      id: "sgc-16in1-firefly",
+      name: "SGC 16 合 1 魔球螢火蟲燈",
+      brand: "SGC LIGHTING",
+      category: "lighting",
+      subcategory: "效果燈",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "結合雷射星點與 LED 魔球雙重光效，支援自動、頻閃、停止轉動與聲控多重模式。",
+      highlights: ["雷射 + LED 雙效合一", "16 合 1 多變光影", "聲控 / 頻閃 / 自動"],
+      specs: [
+        "光源與功能：結合雷射與 LED 魔球特效、支援自動 / 頻閃 / 停止轉動 / 聲控模式"
+      ]
+    },
+    {
+      id: "sgc-mlrg500",
       name: "SGC MLRG500 RGB 全彩動畫雷射燈",
       brand: "SGC LIGHTING",
       category: "lighting",
       subcategory: "雷射燈",
-      featured: false,
-      summary: "搭載 25KPPS 高速振鏡與 RGB 三原色雷射模組，支援 DMX512 與電腦動畫編程控制。",
-      highlights: ["RGB 全彩動畫", "25KPPS 掃描振鏡", "DMX512 / PC 控制"],
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "RGB 三原色高亮度雷射模組搭配 25KPPS 高速振鏡，支援 DMX512 與電腦動畫編程。",
+      highlights: ["RGB 全彩雷射", "25KPPS 高速振鏡", "DMX512 / PC 動畫"],
       specs: [
         "雷射功率：Red 100mW (635nm) / Green 100mW (532nm) / Blue 400mW (450nm)",
-        "控制介面：25KPPS 高速振鏡、支援 DMX512 與 PC 動畫控制"
+        "掃描與控制：25KPPS 高速振鏡、支援 DMX512 與 PC 動畫編程控制"
       ]
     },
     {
-      id: "sgc-effects",
-      name: "SGC 舞台效果燈系列 (16合1魔球螢火蟲 / IGB-B01-9 / IGB-B28)",
-      brand: "SGC LIGHTING",
-      category: "lighting",
-      subcategory: "效果燈",
-      featured: false,
-      summary: "多款舞台氛圍效果燈：16 合 1 魔球螢火蟲燈、IGB-B01-9 小魔球、IGB-B28 藍光飛碟與 SGC 效果燈，支援聲控與自動模式。",
-      highlights: ["16 合 1 魔球螢火蟲", "IGB-B01-9 小魔球", "IGB-B28 藍光飛碟"],
-      specs: [
-        "SGC 16 合 1 魔球螢火蟲燈：雷射 + LED、支援自動 / 頻閃 / 停止轉動 / 聲控模式",
-        "SGC IGB-B01-9 小魔球：聲控 / 自動 / 爆閃 / 遙控",
-        "SGC IGB-B28 飛碟：藍光飛碟效果燈，另備多款 SGC 效果燈具"
-      ]
-    },
-    {
-      id: "sgc-fog-mirror",
-      name: "SGC 專業鏡球與煙霧特效系列 (鏡球 6\"–48\" / 煙霧機 / 地煙機 / 泡沫機)",
+      id: "sgc-mirror-ball",
+      name: "SGC 專業舞台鏡球 (6\" / 12\" / 16\" / 20\" / 48\")",
       brand: "SGC LIGHTING",
       category: "lighting",
       subcategory: "煙霧機/鏡球",
-      featured: false,
-      summary: "全尺寸專業舞台鏡球（6\" 至 48\" 含專用馬達）與煙霧機、地煙機、泡沫機，完整襯托光束與舞台層次。",
-      highlights: ["6\" / 12\" / 16\" / 20\" / 48\" 鏡球", "AC 110V/220V 馬達", "煙霧機 / 地煙機 / 泡沫機"],
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "高折射玻璃貼片全尺寸舞台鏡球，由 6 吋至巨型 48 吋齊備，附 AC110V/220V 旋轉馬達。",
+      highlights: ["6\" 至 48\" 全尺寸", "AC110V / 220V 馬達", "經典舞廳與宴會光效"],
       specs: [
-        "SGC 鏡球：6\" / 12\" / 16\" / 20\" / 48\" 全尺寸供應，搭配 AC 110V / 220V 專用旋轉馬達",
-        "特效機系列：SGC 煙霧機、SGC 地煙機、SGC 泡沫機，適合演藝舞台、婚宴進場與派對場域"
+        "供應尺寸：6\" / 12\" / 16\" / 20\" / 48\" 全規格客製供應",
+        "馬達規格：搭配 AC 110V / 220V 專用吊掛馬達"
+      ]
+    },
+    {
+      id: "sgc-fog-machine",
+      name: "SGC 專業舞台煙霧機",
+      brand: "SGC LIGHTING",
+      category: "lighting",
+      subcategory: "煙霧機/鏡球",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "高效率舞台煙霧產生機，讓電腦搖頭光束燈與雷射燈呈現立體銳利的空間光柱。",
+      highlights: ["快速預熱出煙", "完美襯托光束燈", "舞台演藝必備"],
+      specs: [
+        "應用：搭配電腦燈、雷射燈創造立體體積光柱，適用於劇場、演唱會與宴會廳"
+      ]
+    },
+    {
+      id: "sgc-low-fog",
+      name: "SGC 舞台地煙機",
+      brand: "SGC LIGHTING",
+      category: "lighting",
+      subcategory: "煙霧機/鏡球",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "營造如夢似幻的貼地雲海低煙特效，為婚禮進場、藝文演出與品牌發表增添戲劇張力。",
+      highlights: ["貼地雲海特效", "婚宴進場首選", "舞台視覺升級"],
+      specs: [
+        "型號：SGC 專業地煙機，營造低層貼地雲霧舞台氛圍"
+      ]
+    },
+    {
+      id: "sgc-bubble-machine",
+      name: "SGC 舞台泡沫機",
+      brand: "SGC LIGHTING",
+      category: "lighting",
+      subcategory: "煙霧機/鏡球",
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "大出泡量專業活動泡沫機，適合親子演出、戶外派對與婚慶浪漫氣氛營造。",
+      highlights: ["大出泡量設計", "親子與婚慶活動", "操作簡易安全"],
+      specs: [
+        "型號：SGC 專業泡沫機"
       ]
     },
 
-    // --- 投影機 ---
+    /* ======================================================================
+       投影機 (1 solution model)
+       ====================================================================== */
     {
       id: "sgc-projector-pro",
-      name: "商用與工程級高流明投影機規劃（客製整合）",
+      name: "SGC 商用與工程級高流明投影機系統規劃",
       brand: "SGC PROJECTOR",
       category: "projector",
       subcategory: "投影機",
-      featured: false,
-      summary: "提供會議室、學校階梯教室與演藝空間之高流明工程雷射投影機、超短焦投影與電動銀幕整合規劃，歡迎洽詢最新型號與現場勘查。",
-      highlights: ["高流明雷射工程投影", "電動銀幕與吊架施工", "視訊矩陣與音響同步整合"],
+      image: "assets/images/showcase-led-lobby.jpg",
+      summary: "提供會議室、學校階梯教室與演藝空間之高流明工程雷射投影機、超短焦投影與電動銀幕整合規劃。",
+      highlights: ["高流明雷射工程投影", "電動銀幕與吊架施工", "視訊矩陣同步整合"],
       specs: [
-        "規劃項目：商用簡報投影機、高流明雷射工程投影機、電動／張力銀幕與隱藏式升降吊架",
-        "整合服務：依現場投射距離、環境照度與銀幕尺寸提供客製選型與現場施工調校"
+        "規劃品項：商用簡報投影機、高流明工程雷射投影機、超短焦投影、電動／張力銀幕與升降吊架",
+        "工程整合：依現場投射距離、照度與銀幕尺寸提供客製選型、吊掛施工與畫面校正"
       ]
     },
 
-    // --- 會議系統 ---
+    /* ======================================================================
+       會議系統 (7 models)
+       ====================================================================== */
     {
       id: "sgc-dts8100",
-      name: "SGC DTS8100 數位會議系統 (主機 / 主席 / 列席)",
+      name: "SGC DTS8100 數位會議主機",
       brand: "SGC CONFERENCE",
       category: "conference",
       subcategory: "SGC數位會議",
-      featured: true,
-      summary: "全數位會議主機搭配 DTS8100C 桌上型主席與 DTS8100D 列席鵝頸麥克風，抗干擾且語音清晰。",
-      highlights: ["DTS8100 數位主機", "DTS8100C 主席機", "DTS8100D 列席機"],
+      image: "assets/images/showcase-conference.jpg",
+      summary: "全數位抗干擾會議系統核心主機，穩定管理多席次主席與列席麥克風發言秩序。",
+      highlights: ["全數位音訊架構", "抗手機射頻干擾", "多席次穩定串接"],
       specs: [
-        "系統組成：DTS8100 數位會議主機 + DTS8100C 桌上型主席麥克風 + DTS8100D 桌上型列席麥克風",
-        "適用場域：政府機關、學校會議廳、企業董事會與多功能研討室"
+        "系統定位：SGC DTS8100 數位會議系統核心主機，搭配 DTS8100C 主席機與 DTS8100D 列席機運作",
+        "適用場域：政府機關、大專院校會議廳、企業董事會與國際研討室"
+      ]
+    },
+    {
+      id: "sgc-dts8100c",
+      name: "SGC DTS8100C 桌上型數位主席麥克風",
+      brand: "SGC CONFERENCE",
+      category: "conference",
+      subcategory: "SGC數位會議",
+      image: "assets/images/showcase-conference.jpg",
+      summary: "專為會議主持人設計之數位主席機，具備優先發言控制權與高指向清晰鵝頸收音。",
+      highlights: ["主席優先發言鍵", "高指向防回授", "沉穩桌上型設計"],
+      specs: [
+        "型號：DTS8100C 桌上型主席麥克風（SGC DTS8100 數位會議系統專用）"
+      ]
+    },
+    {
+      id: "sgc-dts8100d",
+      name: "SGC DTS8100D 桌上型數位列席麥克風",
+      brand: "SGC CONFERENCE",
+      category: "conference",
+      subcategory: "SGC數位會議",
+      image: "assets/images/showcase-conference.jpg",
+      summary: "與會代表專用數位列席麥克風，提供清亮自然的近講拾音與發光狀態指示。",
+      highlights: ["代表席數位麥克風", "清晰近講拾音", "簡潔直覺按鍵"],
+      specs: [
+        "型號：DTS8100D 桌上型列席麥克風（SGC DTS8100 數位會議系統專用）"
       ]
     },
     {
       id: "sgc-dsc7200",
-      name: "SGC DSC-7200 會議系統 (主機 / 主席 / 列席)",
+      name: "SGC DSC-7200 會議主機",
       brand: "SGC CONFERENCE",
       category: "conference",
       subcategory: "SGC 會議系統",
-      featured: false,
-      summary: "高穩定性桌上型會議擴聲系統，架構簡潔易於擴充，滿足各類會議發言管理需求。",
-      highlights: ["DSC-7200 會議主機", "主席優先發言控制", "清晰指向性收音"],
+      image: "assets/images/showcase-conference.jpg",
+      summary: "高穩定性會議擴聲主機，架構簡潔可靠，輕鬆與現場音響及 LED 電視牆同步整合。",
+      highlights: ["高穩定會議核心", "架構簡潔好維護", "支援視聽系統連動"],
       specs: [
-        "系統組成：DSC-7200 會議主機 + 桌上型主席麥克風 + 桌上型列席麥克風",
-        "系統特色：穩定串接架構，可與 LED 電視牆及現場音響無縫整合"
+        "系統定位：SGC DSC-7200 會議系統主機，搭配桌上型主席與列席麥克風使用"
       ]
     },
     {
-      id: "sgc-eink-nameplate",
+      id: "sgc-dsc7200c",
+      name: "SGC DSC-7200C 桌上型主席麥克風",
+      brand: "SGC CONFERENCE",
+      category: "conference",
+      subcategory: "SGC 會議系統",
+      image: "assets/images/showcase-conference.jpg",
+      summary: "DSC-7200 會議系統專屬主席單元，賦予會議主席流暢控場與優先發言權。",
+      highlights: ["主席控場優先權", "高靈敏指向收音", "穩定串接配線"],
+      specs: [
+        "型號：DSC-7200C 桌上型主席麥克風"
+      ]
+    },
+    {
+      id: "sgc-dsc7200d",
+      name: "SGC DSC-7200D 桌上型列席麥克風",
+      brand: "SGC CONFERENCE",
+      category: "conference",
+      subcategory: "SGC 會議系統",
+      image: "assets/images/showcase-conference.jpg",
+      summary: "DSC-7200 會議系統專用列席單元，提供清楚穩定的會議發言與抗干擾表現。",
+      highlights: ["列席代表單元", "清晰語音還原", "耐操好維護"],
+      specs: [
+        "型號：DSC-7200 系列桌上型列席麥克風"
+      ]
+    },
+    {
+      id: "sgc-eink-73",
       name: "7.3 吋全彩 E-Ink Spectra 6 智慧電子桌牌",
       brand: "SGC CONFERENCE",
       category: "conference",
       subcategory: "電子桌牌",
-      featured: true,
-      summary: "六色電子紙雙面顯示含筆槽設計，透過 BLE 5.0 / NFC 與 E-sign App 秒速更新與會者名牌，無紙化環保首選。",
+      image: "assets/images/showcase-conference.jpg",
+      summary: "六色電子紙雙面顯示含筆槽設計，透過 BLE 5.0 / NFC 與 E-sign App 秒速更新，無紙化環保會議首選。",
       highlights: ["7.3 吋 E-Ink 六色", "雙面顯示含筆槽", "AAA 電池續航 8 個月"],
       specs: [
-        "顯示螢幕：7.3 吋 E Ink Spectra 6 (800×480，支援黑/白/紅/黃/藍/綠六色)，雙面顯示含筆槽",
-        "連線更新：E-sign App (Android 7.0+)、支援 BLE 5.0 藍牙與 NFC 近場快速寫入",
-        "續航與機身：AAA × 2 電池續航約 8 個月 (每日更新 4 次)、173.8 × 141.8 × 73.6 mm / 206 g"
+        "顯示螢幕：7.3 吋 E Ink Spectra 6 (800×480，支援黑/白/紅/黃/藍/綠六色)，雙面顯示並附筆槽",
+        "連線管理：E-sign App (Android 7.0+)、支援 BLE 5.0 藍牙與 NFC 近場感應更新",
+        "電力與機身：AAA × 2 電池續航約 8 個月 (每日更新 4 次)、173.8 × 141.8 × 73.6 mm / 206 g"
       ]
     },
 
-    // --- 各類線材 ---
+    /* ======================================================================
+       各類線材 > 麥克風線 (1 model)
+       ====================================================================== */
     {
       id: "cmp-cel001",
-      name: "CMP CEL001 專業 24AWG 麥克風訊號線",
+      name: "CMP CEL001 專業 24AWG 麥克風線",
       brand: "CMP CABLE",
       category: "cable",
       subcategory: "麥克風線",
-      featured: false,
-      summary: "高純度 24AWG 導體規格與優質屏蔽層，確保長距離工程佈線低雜訊、訊號純淨穩定。",
-      highlights: ["24AWG 導體規格", "工程佈線級屏蔽", "低損耗純淨傳輸"],
+      image: "assets/images/showcase-stage-av.jpg",
+      summary: "採用高純度 24AWG 導體規格與優質屏蔽層，確保長距離工程佈線低雜訊、訊號純淨。",
+      highlights: ["導體規格 24AWG", "工程佈線級屏蔽", "低損耗純淨傳輸"],
       specs: [
-        "型號與規格：CMP CEL001 麥克風線，導體規格 24AWG，適用於專業錄音、舞台與會議工程配線"
+        "型號與規格：CMP CEL001 麥克風線，導體規格 24AWG",
+        "應用場域：專業錄音、舞台演出、禮堂與會議室工程配線"
       ]
     }
   ],

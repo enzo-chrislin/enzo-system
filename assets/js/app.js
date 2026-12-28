@@ -30,6 +30,7 @@
     const path = window.location.pathname.replace(/\/+$/, "");
     const seg = path.split("/").pop() || "index";
     const clean = seg.replace(/\.html$/i, "").toLowerCase();
+    if (clean === "product") return "products";
     return clean === "" ? "index" : clean;
   }
 
@@ -591,14 +592,14 @@
               <span class="product-cat-badge">${p.subcategory}</span>
               <span class="product-brand">${p.brand}</span>
             </div>
-            <h3 class="product-name">${p.name}</h3>
+            <h3 class="product-name"><a href="product.html?id=${encodeURIComponent(p.id)}">${p.name}</a></h3>
             ${p.price ? `<div class="product-price">${p.price}</div>` : ""}
             <p class="product-summary">${p.summary}</p>
             <div class="product-highlights">
               ${p.highlights.map((h) => `<span class="card-tag">${h}</span>`).join("")}
             </div>
             <div class="product-actions">
-              <button type="button" class="btn btn-secondary btn-sm" style="flex:1;" data-open-product="${p.id}">詳細規格</button>
+              <a href="product.html?id=${encodeURIComponent(p.id)}" class="btn btn-secondary btn-sm" style="flex:1;">詳細規格頁 →</a>
               <a href="contact.html?topic=${encodeURIComponent("產品報價諮詢")}&model=${encodeURIComponent(p.name)}" class="btn btn-primary btn-sm" style="flex:1;">立即詢價</a>
             </div>
           </article>
@@ -636,32 +637,172 @@
       });
     }
 
-    // Spec Modal
-    const modal = document.getElementById("specModal");
-    if (modal) {
-      grid.addEventListener("click", (e) => {
-        const btn = e.target.closest("[data-open-product]");
-        if (!btn) return;
-        const item = DATA.products.find((p) => p.id === btn.dataset.openProduct);
-        if (!item) return;
-        modal.querySelector("#modalBrand").textContent = `${item.brand} · ${item.subcategory}`;
-        modal.querySelector("#modalTitle").textContent = item.name;
-        modal.querySelector("#modalSummary").textContent = item.summary;
-        modal.querySelector("#modalSpecs").innerHTML = item.specs.map((s) => `<li>${s}</li>`).join("");
-        modal.querySelector("#modalInquiry").href = `contact.html?topic=${encodeURIComponent("產品報價諮詢")}&model=${encodeURIComponent(item.name)}`;
-        modal.classList.add("open");
-      });
-
-      modal.addEventListener("click", (e) => {
-        if (e.target === modal || e.target.closest("[data-close-modal]")) {
-          modal.classList.remove("open");
-        }
-      });
-    }
-
     renderCats();
     renderSubs();
     renderGrid();
+  }
+
+  /* ------------------------------------------------------------------------
+     Standalone Product Detail Page (product.html?id=<slug>)
+     ------------------------------------------------------------------------ */
+  function initProductDetail() {
+    const root = document.getElementById("productDetailRoot");
+    if (!root) return;
+
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get("id");
+    const product = DATA.products.find((p) => p.id === id) || DATA.products[0];
+    if (!product) return;
+
+    const catObj = DATA.categories.find((c) => c.id === product.category) || { id: product.category, label: product.subcategory };
+    const imgSrc = product.image || (DATA.categoryImages && DATA.categoryImages[product.category]) || "assets/images/hero-led-wall.jpg";
+
+    document.title = `${product.name}｜SGC 新晶成國際企業有限公司`;
+
+    const bc = document.getElementById("pdBreadcrumb");
+    if (bc) {
+      bc.innerHTML = `
+        <a href="index.html">首頁</a><span>/</span>
+        <a href="products.html">產品系列</a><span>/</span>
+        <a href="products.html?cat=${encodeURIComponent(catObj.id)}">${catObj.label}</a><span>/</span>
+        <a href="products.html?cat=${encodeURIComponent(catObj.id)}&sub=${encodeURIComponent(product.subcategory)}">${product.subcategory}</a><span>/</span>
+        <span>${product.name}</span>
+      `;
+    }
+
+    const imgEl = document.getElementById("pdImage");
+    if (imgEl) {
+      imgEl.src = imgSrc;
+      imgEl.alt = product.name;
+    }
+
+    const brandChip = document.getElementById("pdBrandChip");
+    if (brandChip) brandChip.textContent = product.brand;
+
+    const subChip = document.getElementById("pdSubChip");
+    if (subChip) subChip.textContent = `${catObj.label} · ${product.subcategory}`;
+
+    const modelSlug = document.getElementById("pdModelSlug");
+    if (modelSlug) modelSlug.textContent = product.id.toUpperCase();
+
+    const eyebrow = document.getElementById("pdEyebrow");
+    if (eyebrow) eyebrow.innerHTML = `<span class="eyebrow-dot"></span>${product.brand} · ${product.subcategory}`;
+
+    const titleEl = document.getElementById("pdTitle");
+    if (titleEl) titleEl.textContent = product.name;
+
+    const priceEl = document.getElementById("pdPrice");
+    if (priceEl) {
+      if (product.price) {
+        priceEl.textContent = product.price;
+        priceEl.style.display = "inline-flex";
+      } else {
+        priceEl.style.display = "none";
+      }
+    }
+
+    const summaryEl = document.getElementById("pdSummary");
+    if (summaryEl) summaryEl.textContent = product.summary;
+
+    const highlightsEl = document.getElementById("pdHighlights");
+    if (highlightsEl) {
+      highlightsEl.innerHTML = product.highlights.map((h) => `<span class="card-tag">${h}</span>`).join("");
+    }
+
+    const inquiryBtn = document.getElementById("pdInquiryBtn");
+    if (inquiryBtn) {
+      inquiryBtn.href = `contact.html?topic=${encodeURIComponent("產品報價諮詢")}&model=${encodeURIComponent(product.name)}`;
+    }
+
+    const backCatBtn = document.getElementById("pdBackCategoryBtn");
+    if (backCatBtn) {
+      backCatBtn.href = `products.html?cat=${encodeURIComponent(catObj.id)}&sub=${encodeURIComponent(product.subcategory)}`;
+      backCatBtn.textContent = `← 返回「${product.subcategory}」產品列表`;
+    }
+
+    // Structured Spec Table
+    const specBody = document.getElementById("pdSpecTableBody");
+    if (specBody) {
+      const baseRows = [
+        { k: "品牌 / 系列", v: product.brand },
+        { k: "產品分類", v: `${catObj.label} ＞ ${product.subcategory}` },
+        { k: "型號名稱", v: product.name }
+      ];
+      if (product.price) {
+        baseRows.push({ k: "參考售價", v: product.price });
+      }
+      const parsedSpecs = product.specs.map((line, i) => {
+        const splitIdx = line.indexOf("：");
+        if (splitIdx > 0 && splitIdx < 16) {
+          return { k: line.slice(0, splitIdx), v: line.slice(splitIdx + 1) };
+        }
+        return { k: `技術重點 ${i + 1}`, v: line };
+      });
+      specBody.innerHTML = [...baseRows, ...parsedSpecs]
+        .map((r) => `<tr><td class="pd-spec-key">${r.k}</td><td>${r.v}</td></tr>`)
+        .join("");
+    }
+
+    // Prev / Next within same category
+    const sameCat = DATA.products.filter((p) => p.category === product.category);
+    const idx = sameCat.findIndex((p) => p.id === product.id);
+    const prevItem = idx > 0 ? sameCat[idx - 1] : null;
+    const nextItem = idx >= 0 && idx < sameCat.length - 1 ? sameCat[idx + 1] : null;
+    const navBar = document.getElementById("pdPrevNext");
+    if (navBar) {
+      navBar.innerHTML = `
+        ${
+          prevItem
+            ? `<a class="pd-nav-card" href="product.html?id=${encodeURIComponent(prevItem.id)}"><span>← 上一項產品</span><strong>${prevItem.name}</strong></a>`
+            : `<a class="pd-nav-card" href="products.html?cat=${encodeURIComponent(catObj.id)}"><span>← 返回分類</span><strong>瀏覽全部「${catObj.label}」產品</strong></a>`
+        }
+        ${
+          nextItem
+            ? `<a class="pd-nav-card next" href="product.html?id=${encodeURIComponent(nextItem.id)}"><span>下一項產品 →</span><strong>${nextItem.name}</strong></a>`
+            : `<a class="pd-nav-card next" href="products.html"><span>探索更多 →</span><strong>瀏覽新晶成全部產品系列</strong></a>`
+        }
+      `;
+    }
+
+    // Related Products
+    const relatedSection = document.getElementById("pdRelatedSection");
+    const relatedGrid = document.getElementById("pdRelatedGrid");
+    const relatedTitle = document.getElementById("pdRelatedTitle");
+    const viewAllSub = document.getElementById("pdViewAllSub");
+
+    let related = DATA.products.filter((p) => p.subcategory === product.subcategory && p.id !== product.id);
+    if (!related.length) {
+      related = DATA.products.filter((p) => p.category === product.category && p.id !== product.id);
+    }
+    if (!related.length) {
+      related = DATA.products.filter((p) => p.id !== product.id).slice(0, 3);
+    }
+
+    if (relatedTitle) relatedTitle.textContent = `更多「${product.subcategory}」相關產品`;
+    if (viewAllSub) {
+      viewAllSub.href = `products.html?cat=${encodeURIComponent(catObj.id)}&sub=${encodeURIComponent(product.subcategory)}`;
+    }
+
+    if (relatedGrid && relatedSection) {
+      relatedGrid.innerHTML = related
+        .slice(0, 6)
+        .map(
+          (p) => `
+          <article class="product-card">
+            <div class="product-top">
+              <span class="product-cat-badge">${p.subcategory}</span>
+              <span class="product-brand">${p.brand}</span>
+            </div>
+            <h3 class="product-name"><a href="product.html?id=${encodeURIComponent(p.id)}">${p.name}</a></h3>
+            <p class="product-summary">${p.summary}</p>
+            <div class="product-actions">
+              <a href="product.html?id=${encodeURIComponent(p.id)}" class="btn btn-secondary btn-sm" style="flex:1;">查看規格頁 →</a>
+            </div>
+          </article>
+        `
+        )
+        .join("");
+    }
   }
 
   /* ------------------------------------------------------------------------
@@ -814,6 +955,7 @@
     initLedWorkbench();
     initLedCalculator();
     initProductCatalog();
+    initProductDetail();
     initCases();
     initContactForm();
   });

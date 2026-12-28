@@ -1392,6 +1392,230 @@ button, input, select, textarea {
   line-height: 1.35;
 }
 
+.product-name a {
+  transition: color 0.18s var(--ease);
+}
+
+.product-name a:hover {
+  color: var(--accent);
+}
+
+/* ==========================================================================
+   Standalone Product Detail Page (product.html)
+   ========================================================================== */
+.product-detail-hero {
+  padding-bottom: 56px;
+}
+
+.pd-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+  gap: 36px;
+  align-items: stretch;
+  margin-top: 12px;
+}
+
+.pd-visual-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  min-height: 390px;
+  background: #060a13;
+  box-shadow: var(--shadow-md);
+}
+
+.pd-visual-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pd-visual-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(6, 10, 19, 0.24) 0%, rgba(6, 10, 19, 0.86) 100%);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #ffffff;
+}
+
+.pd-visual-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pd-model-tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #38bdf8;
+  margin-bottom: 4px;
+}
+
+.pd-visual-caption {
+  font-size: 0.9rem;
+  color: rgba(226, 232, 240, 0.86);
+}
+
+.pd-summary-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.pd-summary-panel h1 {
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.24;
+  margin-bottom: 14px;
+}
+
+.pd-price-banner {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: 8px 16px;
+  border-radius: 12px;
+  background: var(--gold-soft);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  color: var(--gold);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.pd-lead {
+  font-size: 1.03rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+.pd-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 26px;
+}
+
+.pd-highlights .card-tag {
+  font-size: 0.84rem;
+  padding: 6px 13px;
+}
+
+.pd-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.pd-service-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.pd-service-item {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+}
+
+.pd-service-item strong {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+
+.pd-service-item span {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.pd-specs-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.pd-spec-key {
+  width: 28%;
+  font-weight: 700;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.pd-nav-bar {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.pd-nav-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 18px 22px;
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  transition: border-color 0.2s var(--ease), transform 0.2s var(--ease);
+}
+
+.pd-nav-card:hover {
+  border-color: var(--accent-border);
+  transform: translateY(-2px);
+}
+
+.pd-nav-card.next {
+  text-align: right;
+}
+
+.pd-nav-card span {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.pd-nav-card strong {
+  font-size: 0.96rem;
+  color: var(--text);
+}
+
+@media (max-width: 960px) {
+  .pd-layout,
+  .pd-specs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pd-visual-card {
+    min-height: 280px;
+  }
+
+  .pd-service-strip,
+  .pd-nav-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .pd-nav-card.next {
+    text-align: left;
+  }
+}
+
 .product-summary {
   font-size: 0.88rem;
   color: var(--text-muted);
