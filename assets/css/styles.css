@@ -274,6 +274,246 @@ button, input, select, textarea {
   color: var(--accent);
 }
 
+/* Multi-Level Product Dropdown Menu */
+.nav-item-dropdown {
+  position: relative;
+}
+
+.nav-item-dropdown > .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 2px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transition: transform 0.22s var(--ease);
+}
+
+.nav-item-dropdown:hover > .nav-link::after,
+.nav-item-dropdown:focus-within > .nav-link::after,
+.nav-item-dropdown > .nav-link.active::after {
+  transform: scaleX(1);
+}
+
+.nav-caret {
+  width: 12px;
+  height: 12px;
+  transition: transform 0.22s var(--ease);
+  opacity: 0.85;
+}
+
+.nav-item-dropdown:hover .nav-caret,
+.nav-item-dropdown:focus-within .nav-caret {
+  transform: rotate(180deg);
+}
+
+.dropdown-panel {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%) translateY(8px);
+  min-width: 220px;
+  padding: 8px;
+  border-radius: 16px;
+  background: var(--bg-card-solid);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-lg);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.2s var(--ease), transform 0.22s var(--ease), visibility 0.2s;
+  z-index: 1200;
+}
+
+/* Invisible hover bridge so moving mouse down into dropdown never loses hover */
+.dropdown-panel::before {
+  content: "";
+  position: absolute;
+  top: -14px;
+  left: 0;
+  right: 0;
+  height: 14px;
+}
+
+.nav-item-dropdown:hover > .dropdown-panel,
+.nav-item-dropdown:focus-within > .dropdown-panel {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+
+.dropdown-list {
+  list-style: none;
+  display: grid;
+  gap: 2px;
+}
+
+.dropdown-item {
+  position: relative;
+}
+
+.dropdown-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 11px 16px;
+  border-radius: 11px;
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  transition: background-color 0.18s var(--ease), color 0.18s var(--ease);
+}
+
+.dropdown-item:hover > .dropdown-link,
+.dropdown-item:focus-within > .dropdown-link,
+.dropdown-link:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.dropdown-chevron {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  opacity: 0.72;
+  transition: transform 0.18s var(--ease), opacity 0.18s var(--ease);
+}
+
+.dropdown-item:hover > .dropdown-link .dropdown-chevron {
+  transform: translateX(3px);
+  opacity: 1;
+}
+
+/* Second-Level Flyout Submenu */
+.submenu-panel {
+  position: absolute;
+  top: -8px;
+  left: calc(100% + 10px);
+  min-width: 240px;
+  padding: 8px;
+  border-radius: 16px;
+  background: var(--bg-card-solid);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-lg);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateX(-6px);
+  transition: opacity 0.18s var(--ease), transform 0.2s var(--ease), visibility 0.18s;
+  z-index: 1210;
+}
+
+/* Invisible side hover bridge */
+.submenu-panel::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -14px;
+  width: 14px;
+}
+
+.dropdown-item:hover > .submenu-panel,
+.dropdown-item:focus-within > .submenu-panel {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateX(0);
+}
+
+.submenu-title {
+  padding: 6px 14px 8px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+/* Mobile Drawer Expandable Product Menu */
+.mobile-accordion-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border-radius: 14px;
+  border: none;
+  background: transparent;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.mobile-accordion-btn:hover,
+.mobile-accordion-btn.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.mobile-sublist {
+  display: none;
+  padding: 6px 0 8px 14px;
+  border-left: 2px solid var(--border);
+  margin: 4px 0 8px 18px;
+  gap: 6px;
+}
+
+.mobile-sublist.open {
+  display: grid;
+}
+
+.mobile-cat-group {
+  display: grid;
+  gap: 4px;
+}
+
+.mobile-cat-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 12px;
+  border-radius: 10px;
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.mobile-cat-head:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.mobile-cat-children {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 2px 12px 8px;
+}
+
+.mobile-cat-chip {
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+}
+
+.mobile-cat-chip:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
 .nav-actions {
   display: flex;
   align-items: center;

@@ -71,6 +71,57 @@
   function renderLayout() {
     const activeKey = getCurrentPageKey();
     const headerHost = document.getElementById("site-header");
+    const productMenu = DATA.productMenu || [];
+
+    const desktopProductDropdown = `
+      <li class="nav-item-dropdown">
+        <a class="nav-link ${activeKey === "products" ? "active" : ""}" href="products.html" aria-haspopup="true">
+          <span>產品系列</span>
+          <svg class="nav-caret" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path d="M4.2 6l3.8 4 3.8-4H4.2z"/>
+          </svg>
+        </a>
+        <div class="dropdown-panel" role="menu" aria-label="產品系列分類">
+          <ul class="dropdown-list">
+            ${productMenu
+              .map((cat) => {
+                const hasKids = cat.children && cat.children.length > 0;
+                return `
+                  <li class="dropdown-item" role="none">
+                    <a class="dropdown-link ${hasKids ? "" : "no-children"}" href="${cat.href}" role="menuitem" ${hasKids ? 'aria-haspopup="true"' : ""}>
+                      <span>${cat.label}</span>
+                      ${
+                        hasKids
+                          ? `<svg class="dropdown-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5L10.5 8 6 12.5"/></svg>`
+                          : ""
+                      }
+                    </a>
+                    ${
+                      hasKids
+                        ? `
+                          <div class="submenu-panel" role="menu" aria-label="${cat.label}子分類">
+                            <div class="submenu-title">${cat.label}</div>
+                            <ul class="dropdown-list">
+                              ${cat.children
+                                .map(
+                                  (child) =>
+                                    `<li role="none"><a class="dropdown-link" href="${child.href}" role="menuitem"><span>${child.label}</span></a></li>`
+                                )
+                                .join("")}
+                            </ul>
+                          </div>
+                        `
+                        : ""
+                    }
+                  </li>
+                `;
+              })
+              .join("")}
+          </ul>
+        </div>
+      </li>
+    `;
+
     if (headerHost) {
       headerHost.className = "site-header";
       headerHost.innerHTML = `
@@ -81,9 +132,10 @@
 
           <nav aria-label="主導覽列">
             <ul class="nav-links">
-              ${NAV_ITEMS.map(
-                (item) =>
-                  `<li><a class="nav-link ${item.key === activeKey ? "active" : ""}" href="${item.href}">${item.label}</a></li>`
+              ${NAV_ITEMS.map((item) =>
+                item.key === "products"
+                  ? desktopProductDropdown
+                  : `<li><a class="nav-link ${item.key === activeKey ? "active" : ""}" href="${item.href}">${item.label}</a></li>`
               ).join("")}
             </ul>
           </nav>
@@ -107,10 +159,40 @@
       drawer.className = "mobile-drawer";
       drawer.id = "mobileDrawer";
       drawer.innerHTML = `
-        ${NAV_ITEMS.map(
-          (item) =>
-            `<a class="nav-link ${item.key === activeKey ? "active" : ""}" href="${item.href}">${item.label}<span>→</span></a>`
-        ).join("")}
+        ${NAV_ITEMS.map((item) => {
+          if (item.key !== "products") {
+            return `<a class="nav-link ${item.key === activeKey ? "active" : ""}" href="${item.href}">${item.label}<span>→</span></a>`;
+          }
+          return `
+            <div>
+              <button type="button" class="mobile-accordion-btn ${activeKey === "products" ? "active" : ""}" id="mobileProductToggle" aria-expanded="true">
+                <span>產品系列</span>
+                <span>▾</span>
+              </button>
+              <div class="mobile-sublist open" id="mobileProductSublist">
+                ${productMenu
+                  .map(
+                    (cat) => `
+                      <div class="mobile-cat-group">
+                        <a class="mobile-cat-head" href="${cat.href}">
+                          <span>${cat.label}</span>
+                          ${cat.children && cat.children.length ? "<span>›</span>" : ""}
+                        </a>
+                        ${
+                          cat.children && cat.children.length
+                            ? `<div class="mobile-cat-children">${cat.children
+                                .map((ch) => `<a class="mobile-cat-chip" href="${ch.href}">${ch.label}</a>`)
+                                .join("")}</div>`
+                            : ""
+                        }
+                      </div>
+                    `
+                  )
+                  .join("")}
+              </div>
+            </div>
+          `;
+        }).join("")}
         <div style="margin-top: 16px; display: grid; gap: 10px;">
           <a href="contact.html" class="btn btn-primary">預約免費場勘與規劃</a>
           <a href="${DATA.company.phoneHref}" class="btn btn-secondary">致電 ${DATA.company.phone}</a>
@@ -123,6 +205,15 @@
         const isOpen = drawer.classList.toggle("open");
         menuBtn.setAttribute("aria-expanded", String(isOpen));
       });
+
+      const prodToggle = document.getElementById("mobileProductToggle");
+      const prodSublist = document.getElementById("mobileProductSublist");
+      if (prodToggle && prodSublist) {
+        prodToggle.addEventListener("click", () => {
+          const open = prodSublist.classList.toggle("open");
+          prodToggle.setAttribute("aria-expanded", String(open));
+        });
+      }
     }
 
     const footerHost = document.getElementById("site-footer");
@@ -435,7 +526,7 @@
 
     const params = new URLSearchParams(window.location.search);
     let activeCat = params.get("cat") || "all";
-    let activeSub = "all";
+    let activeSub = params.get("sub") || "all";
     let keyword = "";
 
     function renderCats() {

@@ -194,11 +194,75 @@ window.SGC_DATA = {
 
   categories: [
     { id: "all", label: "全部產品" },
-    { id: "led", label: "LED 電視牆" },
-    { id: "audio", label: "專業與家用音響" },
-    { id: "lighting", label: "舞台燈光與特效" },
-    { id: "conference", label: "智慧會議系統" },
-    { id: "cable", label: "各類專業線材" }
+    { id: "audio", label: "音響" },
+    { id: "lighting", label: "燈光" },
+    { id: "projector", label: "投影機" },
+    { id: "led", label: "LED電視牆" },
+    { id: "conference", label: "會議系統" },
+    { id: "cable", label: "各類線材" }
+  ],
+
+  productMenu: [
+    {
+      id: "audio",
+      label: "音響",
+      href: "products.html?cat=audio",
+      children: [
+        { label: "混音機", href: "products.html?cat=audio&sub=" + encodeURIComponent("混音機") },
+        { label: "PA音響喇叭", href: "products.html?cat=audio&sub=" + encodeURIComponent("PA音響喇叭") },
+        { label: "擴大機", href: "products.html?cat=audio&sub=" + encodeURIComponent("擴大機") },
+        { label: "麥克風", href: "products.html?cat=audio&sub=" + encodeURIComponent("麥克風") },
+        { label: "ELAC重低音喇叭", href: "products.html?cat=audio&sub=" + encodeURIComponent("ELAC重低音喇叭") },
+        { label: "家用音響喇叭", href: "products.html?cat=audio&sub=" + encodeURIComponent("家用音響喇叭") },
+        { label: "Klipsch重低音喇叭", href: "products.html?cat=audio&sub=" + encodeURIComponent("Klipsch重低音喇叭") },
+        { label: "CERWIN-VEGA 耳機 藍牙喇叭", href: "products.html?cat=audio&sub=" + encodeURIComponent("CERWIN-VEGA 耳機 藍牙喇叭") }
+      ]
+    },
+    {
+      id: "lighting",
+      label: "燈光",
+      href: "products.html?cat=lighting",
+      children: [
+        { label: "電腦燈", href: "products.html?cat=lighting&sub=" + encodeURIComponent("電腦燈") },
+        { label: "舞台燈", href: "products.html?cat=lighting&sub=" + encodeURIComponent("舞台燈") },
+        { label: "效果燈", href: "products.html?cat=lighting&sub=" + encodeURIComponent("效果燈") },
+        { label: "雷射燈", href: "products.html?cat=lighting&sub=" + encodeURIComponent("雷射燈") },
+        { label: "煙霧機/鏡球", href: "products.html?cat=lighting&sub=" + encodeURIComponent("煙霧機/鏡球") }
+      ]
+    },
+    {
+      id: "projector",
+      label: "投影機",
+      href: "products.html?cat=projector",
+      children: []
+    },
+    {
+      id: "led",
+      label: "LED電視牆",
+      href: "products.html?cat=led",
+      children: [
+        { label: "LED電視牆", href: "products.html?cat=led&sub=" + encodeURIComponent("LED電視牆") },
+        { label: "LED 規格選型與試算", href: "led-wall.html" }
+      ]
+    },
+    {
+      id: "conference",
+      label: "會議系統",
+      href: "products.html?cat=conference",
+      children: [
+        { label: "SGC數位會議", href: "products.html?cat=conference&sub=" + encodeURIComponent("SGC數位會議") },
+        { label: "SGC 會議系統", href: "products.html?cat=conference&sub=" + encodeURIComponent("SGC 會議系統") },
+        { label: "電子桌牌", href: "products.html?cat=conference&sub=" + encodeURIComponent("電子桌牌") }
+      ]
+    },
+    {
+      id: "cable",
+      label: "各類線材",
+      href: "products.html?cat=cable",
+      children: [
+        { label: "麥克風線", href: "products.html?cat=cable&sub=" + encodeURIComponent("麥克風線") }
+      ]
+    }
   ],
 
   products: [
@@ -672,7 +736,7 @@ window.SGC_DATA = {
       name: "Klipsch SPL 重低音系列 (SPL-100 / SPL-120 / SPL-150)",
       brand: "Klipsch",
       category: "audio",
-      subcategory: "重低音喇叭",
+      subcategory: "Klipsch重低音喇叭",
       featured: false,
       summary: "標誌性古銅色 Cerametallic 陶瓷金屬低音單體搭配高效率 D 類擴大，最低下潛至 18Hz。",
       highlights: ["10 / 12 / 15 吋選擇", "最高 800W 峰值", "下潛至 18Hz / 122dB"],
@@ -687,7 +751,7 @@ window.SGC_DATA = {
       name: "ELAC SUB-1020 10 吋主動式重低音",
       brand: "ELAC",
       category: "audio",
-      subcategory: "重低音喇叭",
+      subcategory: "ELAC重低音喇叭",
       featured: false,
       summary: "德國 ELAC 精準低頻美學，搭載 BASH 放大技術，為客廳劇院補足紮實沉穩低頻。",
       highlights: ["10 吋低音單體", "BASH 放大技術", "37–200Hz 頻響"],
@@ -759,7 +823,7 @@ window.SGC_DATA = {
       name: "CERWIN-VEGA MINI 攜帶型藍牙喇叭",
       brand: "CERWIN-VEGA",
       category: "audio",
-      subcategory: "耳機與藍牙喇叭",
+      subcategory: "CERWIN-VEGA 耳機 藍牙喇叭",
       featured: false,
       summary: "藍牙 5.3 與 IPX4 防潑水設計，獨立 20W 低音 + 10W 高音 RMS，續航最長達 14 小時。",
       highlights: ["藍牙 5.3 / IPX4", "30W RMS 雙單體", "最長 14 小時續航"],
@@ -774,7 +838,7 @@ window.SGC_DATA = {
       name: "CERWIN-VEGA HB 1 / HB 2 專業監聽耳罩式耳機",
       brand: "CERWIN-VEGA",
       category: "audio",
-      subcategory: "耳機與藍牙喇叭",
+      subcategory: "CERWIN-VEGA 耳機 藍牙喇叭",
       featured: false,
       summary: "高解析低阻 24Ω 耳罩耳機，HB 2 更內建單向動圈麥克風，適合控台監聽與播報。",
       highlights: ["24Ω 易驅動", "10Hz–22kHz 寬頻", "HB 2 附動圈麥克風"],
@@ -831,16 +895,47 @@ window.SGC_DATA = {
     },
     {
       id: "sgc-effects",
-      name: "SGC 舞台效果燈 / 鏡球 / 煙霧特效系列",
+      name: "SGC 舞台效果燈系列 (16合1魔球螢火蟲 / IGB-B01-9 / IGB-B28)",
       brand: "SGC LIGHTING",
       category: "lighting",
-      subcategory: "效果燈與特效",
+      subcategory: "效果燈",
       featured: false,
-      summary: "完整舞台氛圍配件：16 合 1 魔球螢火蟲燈、IGB 小魔球、藍光飛碟、6\"–48\" 鏡球與煙霧/地煙/泡沫機。",
-      highlights: ["16 合 1 魔球螢火蟲", "6\"–48\" 專業鏡球", "煙霧機 / 地煙機 / 泡沫機"],
+      summary: "多款舞台氛圍效果燈：16 合 1 魔球螢火蟲燈、IGB-B01-9 小魔球、IGB-B28 藍光飛碟與 SGC 效果燈，支援聲控與自動模式。",
+      highlights: ["16 合 1 魔球螢火蟲", "IGB-B01-9 小魔球", "IGB-B28 藍光飛碟"],
       specs: [
-        "效果燈：SGC 16 合 1 魔球螢火蟲燈 (雷射+LED/聲控/頻閃)、IGB-B01-9 小魔球、IGB-B28 藍光飛碟",
-        "鏡球與特效機：SGC 鏡球 (6\"/12\"/16\"/20\"/48\" 含馬達)、SGC 煙霧機、地煙機、泡沫機"
+        "SGC 16 合 1 魔球螢火蟲燈：雷射 + LED、支援自動 / 頻閃 / 停止轉動 / 聲控模式",
+        "SGC IGB-B01-9 小魔球：聲控 / 自動 / 爆閃 / 遙控",
+        "SGC IGB-B28 飛碟：藍光飛碟效果燈，另備多款 SGC 效果燈具"
+      ]
+    },
+    {
+      id: "sgc-fog-mirror",
+      name: "SGC 專業鏡球與煙霧特效系列 (鏡球 6\"–48\" / 煙霧機 / 地煙機 / 泡沫機)",
+      brand: "SGC LIGHTING",
+      category: "lighting",
+      subcategory: "煙霧機/鏡球",
+      featured: false,
+      summary: "全尺寸專業舞台鏡球（6\" 至 48\" 含專用馬達）與煙霧機、地煙機、泡沫機，完整襯托光束與舞台層次。",
+      highlights: ["6\" / 12\" / 16\" / 20\" / 48\" 鏡球", "AC 110V/220V 馬達", "煙霧機 / 地煙機 / 泡沫機"],
+      specs: [
+        "SGC 鏡球：6\" / 12\" / 16\" / 20\" / 48\" 全尺寸供應，搭配 AC 110V / 220V 專用旋轉馬達",
+        "特效機系列：SGC 煙霧機、SGC 地煙機、SGC 泡沫機，適合演藝舞台、婚宴進場與派對場域"
+      ]
+    },
+
+    // --- 投影機 ---
+    {
+      id: "sgc-projector-pro",
+      name: "商用與工程級高流明投影機規劃（客製整合）",
+      brand: "SGC PROJECTOR",
+      category: "projector",
+      subcategory: "投影機",
+      featured: false,
+      summary: "提供會議室、學校階梯教室與演藝空間之高流明工程雷射投影機、超短焦投影與電動銀幕整合規劃，歡迎洽詢最新型號與現場勘查。",
+      highlights: ["高流明雷射工程投影", "電動銀幕與吊架施工", "視訊矩陣與音響同步整合"],
+      specs: [
+        "規劃項目：商用簡報投影機、高流明雷射工程投影機、電動／張力銀幕與隱藏式升降吊架",
+        "整合服務：依現場投射距離、環境照度與銀幕尺寸提供客製選型與現場施工調校"
       ]
     },
 
@@ -864,7 +959,7 @@ window.SGC_DATA = {
       name: "SGC DSC-7200 會議系統 (主機 / 主席 / 列席)",
       brand: "SGC CONFERENCE",
       category: "conference",
-      subcategory: "SGC會議系統",
+      subcategory: "SGC 會議系統",
       featured: false,
       summary: "高穩定性桌上型會議擴聲系統，架構簡潔易於擴充，滿足各類會議發言管理需求。",
       highlights: ["DSC-7200 會議主機", "主席優先發言控制", "清晰指向性收音"],
