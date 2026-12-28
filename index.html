@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ENZO SYSTEM | enzo-system.com 上線測試頁</title>
+  <meta name="description" content="enzo-system.com 網站與網域部署測試頁。" />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: rgba(15, 23, 42, 0.78);
+      --border: rgba(148, 163, 184, 0.2);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --ok: #22c55e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.16), transparent 45%),
+        radial-gradient(circle at 80% 80%, rgba(34, 197, 94, 0.12), transparent 45%),
+        var(--bg);
+      line-height: 1.6;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 640px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 32px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #dcfce7;
+      background: rgba(34, 197, 94, 0.14);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      margin-bottom: 20px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--ok);
+      box-shadow: 0 0 10px var(--ok);
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 4vw, 2.35rem);
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    .domain {
+      color: var(--accent);
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1rem;
+      margin-bottom: 28px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .info-item {
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: rgba(30, 41, 59, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+    }
+
+    .label {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .value {
+      font-size: 0.95rem;
+      font-weight: 600;
+      word-break: break-all;
+    }
+
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="badge">
+      <span class="dot" aria-hidden="true"></span>
+      <span>部署測試正常 · Online</span>
+    </div>
+
+    <h1>歡迎來到 <span class="domain">enzo-system.com</span></h1>
+    <p class="subtitle">
+      GitHub 與 Cloudflare 網域連線測試頁面已成功上線。正式網站建置中，敬請期待。
+    </p>
+
+    <section class="info-grid" aria-label="連線狀態資訊">
+      <div class="info-item">
+        <span class="label">目前網域 (Host)</span>
+        <span class="value" id="host">載入中...</span>
+      </div>
+      <div class="info-item">
+        <span class="label">連線協定 (Protocol)</span>
+        <span class="value" id="protocol">載入中...</span>
+      </div>
+      <div class="info-item">
+        <span class="label">完整網址 (URL)</span>
+        <span class="value" id="url">載入中...</span>
+      </div>
+      <div class="info-item">
+        <span class="label">頁面載入時間</span>
+        <span class="value" id="loaded-at">載入中...</span>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>ENZO SYSTEM · 恩左科技</span>
+      <span>Build: Initial Test Page</span>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      document.getElementById("host").textContent = window.location.host || "local file";
+      document.getElementById("protocol").textContent = window.location.protocol.replace(":", "").toUpperCase();
+      document.getElementById("url").textContent = window.location.href;
+      document.getElementById("loaded-at").textContent = new Date().toLocaleString("zh-TW", {
+        hour12: false
+      });
+    })();
+  </script>
+</body>
+</html>
