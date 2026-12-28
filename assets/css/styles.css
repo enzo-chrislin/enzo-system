@@ -445,9 +445,9 @@ button, input, select, textarea {
 }
 
 .hero-content h1 {
-  font-size: clamp(2.25rem, 4.8vw, 3.85rem);
+  font-size: clamp(2.1rem, 4.1vw, 3.45rem);
   font-weight: 800;
-  line-height: 1.15;
+  line-height: 1.18;
   letter-spacing: -0.025em;
   color: #ffffff;
   margin-bottom: 20px;
